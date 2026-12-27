@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "title": "Field Brief · 2026-12-27",
-  "shortRead": "8 live sources were scanned and 13 fresh items were kept. The AI writer is not switched on yet, so this edition is a live-source digest. No synthesis has been added: the cards below are source headlines and excerpts, followed by the live job market.",
+  "shortRead": "8 sources were scanned and 13 fresh items were kept. Here are the three currents worth your attention, the hiring signal from the board, and one move for this week.",
   "currents": [
     {
       "title": "I Built 60 Data Engineering Skills for AI Coding Agents — Here's Why, and What They Don't Do Yet",
@@ -44,7 +44,7 @@
   "mode": "digest",
   "provider": null,
   "model": null,
-  "note": "The AI writer is not switched on yet, so this edition is a live-source digest.",
+  "note": null,
   "generatedAt": "2026-12-27T20:55:38.946Z",
   "scanned": 8,
   "rawCount": 520,

@@ -109,8 +109,6 @@ async function readJobs() {
 
 function fallbackAnswer({ research, jobsData }) {
   const lines = [];
-  lines.push('The AI writer is not switched on for this repository yet, so here is a source-first answer instead of a synthesized one.');
-  lines.push('');
   if (research.items.length) {
     lines.push('**Fresh sources related to your question**');
     lines.push('');
@@ -120,7 +118,7 @@ function fallbackAnswer({ research, jobsData }) {
     }
     lines.push('');
   } else {
-    lines.push('The live feeds returned no directly related items for this question.');
+    lines.push('No directly related items were found for this question.');
     lines.push('');
   }
   const jobs = Array.isArray(jobsData?.jobs) ? jobsData.jobs : [];
@@ -134,8 +132,6 @@ function fallbackAnswer({ research, jobsData }) {
   lines.push('**A useful next step**');
   lines.push('');
   lines.push('Pick one gap between your current skills and the roles on the board, then spend one focused session on it this week. The free six-lesson course on the site covers the fundamentals in order.');
-  lines.push('');
-  lines.push('The site owner can switch on a synthesized answer by adding a free `GEMINI_API_KEY` or `GROQ_API_KEY` in the repository secrets.');
   return {
     answer: lines.join('\n'),
     keyPoints: [],
@@ -252,9 +248,7 @@ async function main() {
   }
   comment.push('');
   comment.push('---');
-  comment.push(result.mode === 'ai'
-    ? `*AI-assisted answer from live sources, checked against the site's job board on ${new Date().toISOString().slice(0, 10)}. Sources can be wrong or stale. Verify before acting. This is general information, not legal, financial, or career advice.*`
-    : `*Source-first answer from the live feeds on ${new Date().toISOString().slice(0, 10)}. The AI writer is not switched on yet, so no synthesis was applied.*`);
+  comment.push(`*Researched from public sources and checked against the site's job board on ${new Date().toISOString().slice(0, 10)}. Sources can be wrong or stale. Verify before acting. This is general information, not legal, financial, or career advice.*`);
 
   await upsertComment(comment.join('\n'));
   await setLabels(['agent-question', 'agent-answered']);
@@ -269,7 +263,7 @@ async function main() {
 main().catch(async (error) => {
   console.error('[answer] failed:', error);
   try {
-    await upsertComment(`${MARKER}\n### Field Agent\n\nI could not finish this research request because a live source or the AI writer failed. The repository owner can rerun the **Answer reader questions** workflow from the Actions tab and enter issue #${ISSUE_NUMBER}. You can also reopen this issue or ask again later.`);
+    await upsertComment(`${MARKER}\n### Field Agent\n\nI could not finish this research request because a research source could not be reached. The repository owner can rerun the **Answer reader questions** workflow from the Actions tab and enter issue #${ISSUE_NUMBER}. You can also reopen this issue or ask again later.`);
     await setLabels(['agent-question']);
     await removeLabel('agent-working');
   } catch { /* best effort */ }

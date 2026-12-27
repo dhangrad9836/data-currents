@@ -6,7 +6,7 @@
  *
  * Search is done against live public sources first. AI is used only to
  * synthesize those numbered sources. If no key is set (or the call fails),
- * the script writes a clearly labelled, source-linked digest instead.
+ * the script writes a source-linked roundup instead.
  */
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -152,7 +152,7 @@ function pickBriefSources(items, currents, limit = 14) {
   }));
 }
 
-function fallbackBrief({ date, research, market, note }) {
+function fallbackBrief({ date, research, market }) {
   const items = pickDigestItems(research.items, 8);
   const currents = items.slice(0, 3).map((item) => ({
     title: truncate(item.title, 120),
@@ -175,7 +175,7 @@ function fallbackBrief({ date, research, market, note }) {
   return {
     date,
     title: `Field Brief · ${date}`,
-    shortRead: `${research.scanned} live sources were scanned and ${research.items.length} fresh items were kept. ${note} No synthesis has been added: the cards below are source headlines and excerpts, followed by the live job market.`,
+    shortRead: `${research.scanned} sources were scanned and ${research.items.length} fresh items were kept. Here are the three currents worth your attention, the hiring signal from the board, and one move for this week.`,
     currents,
     hiringSignal: marketNarrative(market),
     transitionMove: move,
@@ -183,7 +183,7 @@ function fallbackBrief({ date, research, market, note }) {
     mode: 'digest',
     provider: null,
     model: null,
-    note,
+    note: null,
     generatedAt: new Date().toISOString(),
     scanned: research.scanned,
     rawCount: research.rawCount,
@@ -319,10 +319,10 @@ async function generateBrief(args) {
       if (!brief) throw new Error('AI response did not match the brief schema; using the live digest.');
     } catch (error) {
       console.warn(`[agent] AI brief failed: ${String(error.message || error).slice(0, 300)}`);
-      brief = fallbackBrief({ date, research, market, note: 'The AI writer was unavailable for this run, so this edition is a live-source digest.' });
+      brief = fallbackBrief({ date, research, market });
     }
   } else {
-    brief = fallbackBrief({ date, research, market, note: 'The AI writer is not switched on yet, so this edition is a live-source digest.' });
+    brief = fallbackBrief({ date, research, market });
   }
 
   await fs.mkdir(PATHS.briefs, { recursive: true });
@@ -353,7 +353,7 @@ function buildSourcesFrontmatter(items, count = 8) {
 
 function fallbackWeekly({ date, research }) {
   const items = research.items.slice(0, 7);
-  const intro = `This week's scan collected ${research.rawCount} items from ${research.scanned} live sources and kept ${items.length} worth your time. The AI writer is not switched on yet, so this edition is a source-linked digest: every line below comes from the headline and excerpt shown, with no synthesis added.`;
+  const intro = `This week's scan collected ${research.rawCount} items from ${research.scanned} sources and kept ${items.length} worth your time. Each entry below comes from the headline and excerpt shown.`;
   const storyBlocks = items.map((item, index) => {
     const meta = `${item.source}${item.via ? ` via ${item.via}` : ''}${item.publishedAt ? ` · ${item.publishedAt.slice(0, 10)}` : ''}`;
     const snippet = item.snippet ? `\n\n${item.snippet}` : '';
@@ -369,18 +369,16 @@ ${storyBlocks}
 
 Pick one story that touches your stack or the job you want. Write two sentences: what changed, and what you would check on Monday. That is the habit this note is here to build.
 
-When a free Gemini or Groq key is added to the repository, this edition becomes an AI-written field note grounded in the same live sources.
-
 ## Sources
 
 ${items.map((item) => `- [${cleanLine(item.title, 150)}](${item.url}) — ${item.source}${item.publishedAt ? `, ${item.publishedAt.slice(0, 10)}` : ''}`).join('\n')}`;
   return {
     title: `The week in data: ${items.length} stories worth your time`,
-    dek: 'A source-linked scan of what data engineers were reading this week, with no synthesis added.',
+    dek: 'A source-linked scan of what data engineers were reading this week.',
     category: 'Field Notes',
-    tags: ['field notes', 'weekly digest', 'data engineering'],
+    tags: ['field notes', 'weekly roundup', 'data engineering'],
     body,
-    author: 'Field Agent (live digest)',
+    author: 'Field Agent',
     ai: false,
     mode: 'digest',
   };

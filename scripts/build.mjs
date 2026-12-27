@@ -324,7 +324,7 @@ async function main() {
   // Journal index
   await write('journal/index.html', page({
     title: 'The Journal',
-    description: 'Practical data engineering essays: pipelines, modeling, careers, and where AI helps. Editorial work and agent-written notes are clearly labelled.',
+    description: 'Practical data engineering essays: pipelines, modeling, careers, and where AI helps. Every note links its sources.',
     root: '../',
     current: 'journal',
     page: 'journal',
@@ -434,7 +434,7 @@ async function main() {
   // About
   await write('about/index.html', page({
     title: 'About & editorial standards',
-    description: 'How Data Currents uses live sources, free AI, a daily job board, and an open publishing process — and the standards behind it.',
+    description: 'How Data Currents uses public sources, a daily job board, and an open publishing process — and the standards behind it.',
     root: '../',
     current: 'about',
     page: 'about',

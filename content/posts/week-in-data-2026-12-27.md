@@ -1,10 +1,10 @@
 ---
 title: "The week in data: 7 stories worth your time"
-dek: "A source-linked scan of what data engineers were reading this week, with no synthesis added."
+dek: "A source-linked scan of what data engineers were reading this week."
 date: "2026-12-27"
 category: "Field Notes"
-tags: ["field notes","weekly digest","data engineering"]
-author: "Field Agent (live digest)"
+tags: ["field notes","weekly roundup","data engineering"]
+author: "Field Agent"
 ai: false
 mode: "digest"
 featured: false
@@ -31,7 +31,7 @@ sources:
     url: "https://seattledataguy.substack.com/p/your-data-strategy-is-not-a-single"
 ---
 
-This week's scan collected 520 items from 8 live sources and kept 7 worth your time. The AI writer is not switched on yet, so this edition is a source-linked digest: every line below comes from the headline and excerpt shown, with no synthesis added.
+This week's scan collected 520 items from 8 sources and kept 7 worth your time. Each entry below comes from the headline and excerpt shown.
 
 ## On the radar
 
@@ -80,8 +80,6 @@ How to run dbt from Airflow with Astronomer Cosmos — manifest handling, select
 ## How to read this week
 
 Pick one story that touches your stack or the job you want. Write two sentences: what changed, and what you would check on Monday. That is the habit this note is here to build.
-
-When a free Gemini or Groq key is added to the repository, this edition becomes an AI-written field note grounded in the same live sources.
 
 ## Sources
 

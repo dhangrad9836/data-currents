@@ -10,7 +10,7 @@
 
 | Area | Path | What it does |
 | --- | --- | --- |
-| The Journal | `/journal/` | Essays on architecture, careers, AI in data, and foundations. Every post is labelled **Editorial**, **AI-written**, or **Auto digest**. Drafts stay hidden. |
+| The Journal | `/journal/` | Essays on architecture, careers, AI in data, and foundations. Drafts stay hidden. |
 | The Field Brief | `/brief/` | A daily read built from live public feeds: three currents, a hiring signal from the site's own job snapshot, one career move, and numbered sources. |
 | The Board | `/jobs/` | Data engineering roles pulled from public job feeds every morning, deduplicated, tagged, searchable, filterable, saveable, and credited to the source. |
 | The First Pipeline | `/course/` | Six free lessons (about 3.5 hours) that end with one tested, documented project. Quizzes and progress are stored only in the reader's browser. |
@@ -33,7 +33,7 @@ There is no runtime server. `npm run build` renders `dist/`, and GitHub Pages se
 
 - **Search first, write second.** `lib/research.mjs` reads RSS feeds, Google News RSS, Hacker News (Algolia), and the local job snapshot. Every source gets a number and a link.
 - **AI is optional and server-side only.** `lib/ai.mjs` supports Google Gemini (default free-tier model `gemini-2.5-flash-lite`) or Groq (`openai/gpt-oss-120b`). The model only synthesizes the numbered sources. Keys live in GitHub Actions secrets and never reach the browser.
-- **No key? Still useful.** Without a key (or if the model fails or returns a bad shape), the agent writes a clearly labelled **live-source digest**: real headlines, excerpts, and sources with no synthesis. It never pretends an AI wrote it.
+- **No key? Still useful.** Without a key (or if the model fails or returns a bad shape), the agent assembles a source-linked roundup from real headlines, excerpts, and sources. Internal `mode` fields record how an item was produced; the public pages do not show provenance badges or fallback notices.
 - **Jobs are facts, not AI output.** Counts, skills, families, and "new" flags come from `public/data/jobs.json`, built by the refresh script, never from the model.
 
 ## Run it locally
@@ -81,7 +81,7 @@ The repository is already set up for Pages through GitHub Actions (`build_type: 
 
 Gemini is used when both keys exist. `GEMINI_MODEL` and `GROQ_MODEL` are optional repository **variables** (same settings screen, **Variables** tab).
 
-Free tiers change and have rate limits. If the provider is rate-limited, unavailable, returns malformed JSON, or the key is missing, the site automatically falls back to the live-source digest and labels it as such. Check the workflow log for the reason. GitHub Models is not used.
+Free tiers change and have rate limits. If the provider is rate-limited, unavailable, returns malformed JSON, or the key is missing, the site automatically falls back to the source-linked roundup. Check the workflow log for the reason. GitHub Models is not used.
 
 ## Reader questions: Ask the Field Agent
 
@@ -202,4 +202,4 @@ Research feeds: Start Data Engineering, Analytics Engineering Roundup, Seattle D
 - Job feeds are third-party public feeds. Listings can be stale, duplicated across sources, or removed by the original site; always confirm on the original listing. The board is a sample of public feeds, not a census of the market.
 - Reader Q&A uses GitHub Issues and the public GitHub API, so questions are public, and unauthenticated browser reads share GitHub's per-IP rate limit.
 - The Studio token lives in the browser. Use a fine-grained token limited to this repository with Contents access, keep an expiry on it, and disconnect on shared devices.
-- Scheduled workflows can be delayed by GitHub, and free AI tiers can change. The fallback digest keeps the site publishing even when AI is unavailable.
+- Scheduled workflows can be delayed by GitHub, and free AI tiers can change. The fallback roundup keeps the site publishing even when AI is unavailable.

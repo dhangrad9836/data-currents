@@ -142,12 +142,11 @@
       if (qaCount) qaCount.textContent = `${answered.length} answered`;
       qaList.innerHTML = answered.map(({ issue, answer }, index) => {
         const question = String(issue.title || '').replace(/^\s*\[(?:ask|question)\]\s*/i, '').trim() || 'Reader question';
-        const isAI = /AI-assisted answer/i.test(String(answer.body || ''));
         const date = new Date(answer.created_at || issue.created_at);
         const dateText = Number.isNaN(date.getTime()) ? '' : date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
         return `<article class="qa-item" ${index === 0 ? 'id="qa-github"' : ''}>
           <p class="qa-item__q"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3l1.7 4.8L17.5 9.5l-4.8 1.7L11 16l-1.7-4.8L4.5 9.5l4.8-1.7L11 3Z"/></svg>${esc(question)}</p>
-          <p class="qa-item__meta">${esc(dateText)} · ${isAI ? 'AI-assisted answer' : 'Source-first answer'}</p>
+          <p class="qa-item__meta">${esc(dateText)}</p>
           <div class="qa-item__answer">${excerpt(answer.body)}</div>
           <a class="qa-item__link" href="${esc(safeUrl(issue.html_url))}" target="_blank" rel="noopener noreferrer">Read the full answer &amp; sources ${'&rarr;'}</a>
         </article>`;
