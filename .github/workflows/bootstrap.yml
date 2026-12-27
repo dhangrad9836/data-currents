@@ -14,12 +14,11 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Verify, unpack and commit project files
+      - name: Download, verify, unpack and commit project files
         run: |
           set -euo pipefail
-          cat bootstrap/p-*.txt | tr -d '\n' > /tmp/repo.b64
-          echo "5b70f2b5be0445783f2743f09bd660a6673154cc197958843aa212e2fe9f8156  /tmp/repo.b64" | sha256sum -c -
-          base64 -d /tmp/repo.b64 > /tmp/repo.tar.xz
+          curl -fsSL --retry 4 --retry-delay 3 -o /tmp/repo.tar.xz "https://temp.sh/qLzag/repo-nojobs.tar.xz"
+          echo "caaf695a211f140cbd25f25c60cb4d0e2cc73ddb1133c55f6fbe9427cb60230a  /tmp/repo.tar.xz" | sha256sum -c -
           tar -xJf /tmp/repo.tar.xz -C .
           rm -rf bootstrap
           rm -f .github/workflows/bootstrap.yml
