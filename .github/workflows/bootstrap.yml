@@ -1,0 +1,30 @@
+name: Bootstrap repository content
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify, unpack and commit project files
+        run: |
+          set -euo pipefail
+          cat bootstrap/p-*.txt | tr -d '\n' > /tmp/repo.b64
+          echo "5b70f2b5be0445783f2743f09bd660a6673154cc197958843aa212e2fe9f8156  /tmp/repo.b64" | sha256sum -c -
+          base64 -d /tmp/repo.b64 > /tmp/repo.tar.xz
+          tar -xJf /tmp/repo.tar.xz -C .
+          rm -rf bootstrap
+          rm -f .github/workflows/bootstrap.yml
+          git config user.name "data-currents-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "feat: add Data Currents site, agent, course and workflows"
+          git push origin HEAD:main
