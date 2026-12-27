@@ -2,7 +2,7 @@
 
 **A field guide to data engineering.** A source-linked blog, a daily research brief, a job board that refreshes every morning, a free six-lesson mini course, and a browser editor for the site owner. It builds as a static site and publishes free on GitHub Pages.
 
-- **Live site (once Pages is enabled):** <https://dhangrad9836.github.io/data-currents>
+- **Live site:** <https://dhangrad9836.github.io/data-currents>
 - **Repository:** <https://github.com/dhangrad9836/data-currents>
 - **Stack:** Node.js 22+, a small static-site generator (`scripts/build.mjs`), plain CSS and browser JavaScript, GitHub Actions. No framework, no database, no paid server.
 
@@ -87,12 +87,12 @@ Free tiers change and have rate limits. If the provider is rate-limited, unavail
 
 On `/brief/`, the **Ask the Field Agent** panel opens a prefilled GitHub issue in the repository. Nothing is sent from the static page itself; the reader presses **Create** on GitHub.
 
-- `.github/ISSUE_TEMPLATE/ask-the-agent.md` adds the `agent-question` label and the `[Ask]` title prefix.
-- `.github/workflows/answer-question.yml` runs `scripts/answer-issue.mjs` when an issue is opened with `[Ask]` in the title or the `agent-question` label. It can be rerun from the Actions tab by the owner.
+- `.github/ISSUE_TEMPLATE/ask-the-agent.md` adds the `agent-question` label and the `[Ask]` title prefix. The labels `agent-question`, `agent-working`, and `agent-answered` are already created in the repository; if you recreate the repo, create them too (GitHub only applies template labels that exist).
+- `.github/workflows/answer-question.yml` runs `scripts/answer-issue.mjs` when an issue is opened with `[Ask]` in the title or the `agent-question` label. It refreshes the job snapshot first, then researches. The owner can rerun it from **Actions → Answer reader questions → Run workflow** with an issue number; a rerun updates the existing agent comment instead of posting a duplicate.
 - The script searches live sources for the question, finds related roles on the local job board, and then:
   - asks the configured AI model for a cited, 170–300 word answer with key points and next steps; or
-  - without a key, posts a source-first answer listing related sources and roles.
-- It comments with a hidden `<!-- data-currents-agent -->` marker, swaps labels to `agent-answered`, and closes the issue. Questions are public; readers are warned not to include private information.
+  - without a key, posts a source-first answer with on-topic sources, the skills most requested across open roles on the board, and related roles.
+- It writes the answer in a comment with a hidden `<!-- data-currents-agent -->` marker, adds `agent-answered`, removes `agent-working`, and closes the issue. Questions are public; readers are warned not to include private information.
 - The brief page reads public `agent-question` issues from `api.github.com` in the browser and shows the newest answered ones. Unauthenticated GitHub API requests are limited (about 60 per hour per IP), so the panel shows a "check back" or GitHub fallback link if the limit is hit.
 
 If an answer does not appear, make sure the issue title starts with `[Ask]`, Actions are enabled, and the workflow has `issues: write` permission (it is declared in the file). Questions asked through the site open a new issue, so the reader must complete the GitHub form.
@@ -143,7 +143,7 @@ Add `draft: true` to keep a post out of the build. `npm run check` validates fro
 | Deploy site | `.github/workflows/deploy.yml` | Push to `main`, manual | `npm ci` → `npm run jobs` → `npm run build` → deploy `dist/` to Pages. |
 | Daily refresh | `.github/workflows/daily.yml` | `17 6 * * *` (06:17 UTC) + manual | Refreshes jobs, writes today's brief, commits `content/briefs/` and `public/data/`, builds, deploys. |
 | Weekly field note | `.github/workflows/weekly.yml` | `31 8 * * 1` (Mondays 08:31 UTC) + manual | Refreshes jobs, writes `content/posts/week-in-data-YYYY-MM-DD.md`, commits it, builds, deploys. |
-| Answer reader questions | `.github/workflows/answer-question.yml` | Issue opened with `[Ask]` / `agent-question` | Researches and answers in a public comment, labels, closes. |
+| Answer reader questions | `.github/workflows/answer-question.yml` | Issue opened with `[Ask]` / `agent-question`, manual (issue number) | Refreshes jobs, researches and answers in a public comment, labels, closes. Reruns update the same comment. |
 
 Notes:
 
@@ -189,7 +189,7 @@ Research feeds: Start Data Engineering, Analytics Engineering Roundup, Seattle D
 | Daily or weekly workflow fails at `git push` | Workflow permissions are read-only. Set **Settings → Actions → General → Workflow permissions → Read and write permissions**. |
 | Job board says it could not load | `public/data/jobs.json` is missing from the build. Run `npm run jobs` locally, or rerun the deploy workflow, which refreshes jobs before building. |
 | Brief still says "Live digest" | No AI key is visible to the workflow, the key is invalid, quota is exhausted, or the model returned a shape that failed validation. Check the workflow log for `[agent] AI ... failed`. Confirm the secret is a **repository** secret, not an environment secret. |
-| Reader question issue gets no answer | Title must start with `[Ask]` or carry the `agent-question` label; confirm Actions are enabled and the issue is not a pull request. Rerun the **Answer reader questions** workflow from the Actions tab. |
+| Reader question issue gets no answer | Title must start with `[Ask]` or carry the `agent-question` label; confirm Actions are enabled and the issue is not a pull request, and that the `agent-question` / `agent-working` / `agent-answered` labels exist. Rerun the **Answer reader questions** workflow from the Actions tab and enter the issue number. |
 | Editor's desk cannot connect | Use a fine-grained token with repository access to this repo and **Contents: Read and write**. `401` = invalid/expired token, `403` = permissions, `404` = repository not selected for the token. |
 | Ask form opens nothing | The browser blocked the new tab. Use the fallback link that appears under the form, or allow pop-ups for the site. |
 | Fonts look like system defaults | Run `npm install`; the build copies the font files from the `@fontsource-variable` packages into `dist/assets/fonts/`. |

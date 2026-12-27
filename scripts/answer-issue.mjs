@@ -14,6 +14,7 @@ import {
   collectResearch,
   researchContext,
   findRelevantJobs,
+  countSkills,
 } from '../lib/research.mjs';
 
 const MARKER = '<!-- data-currents-agent -->';
@@ -80,6 +81,24 @@ async function setLabels(labels) {
   }).catch((error) => console.warn(`[answer] labels failed: ${error.message}`));
 }
 
+async function removeLabel(label) {
+  await gh(`/repos/${OWNER}/${REPO_NAME}/issues/${ISSUE_NUMBER}/labels/${encodeURIComponent(label)}`, {
+    method: 'DELETE',
+  }).catch((error) => console.warn(`[answer] could not remove ${label}: ${error.message}`));
+}
+
+async function upsertComment(body) {
+  const commentsPath = `/repos/${OWNER}/${REPO_NAME}/issues/${ISSUE_NUMBER}/comments`;
+  const comments = await gh(`${commentsPath}?per_page=100`).catch(() => []);
+  const existing = Array.isArray(comments)
+    ? comments.find((comment) => String(comment.body || '').includes(MARKER))
+    : null;
+  if (existing) {
+    return gh(`/repos/${OWNER}/${REPO_NAME}/issues/comments/${existing.id}`, { method: 'PATCH', body: { body } });
+  }
+  return gh(commentsPath, { method: 'POST', body: { body } });
+}
+
 async function readJobs() {
   try {
     return JSON.parse(await fs.readFile(PATHS.jobs, 'utf8'));
@@ -88,7 +107,7 @@ async function readJobs() {
   }
 }
 
-function fallbackAnswer({ question, research, relevantJobs }) {
+function fallbackAnswer({ research, jobsData }) {
   const lines = [];
   lines.push('The AI writer is not switched on for this repository yet, so here is a source-first answer instead of a synthesized one.');
   lines.push('');
@@ -104,17 +123,19 @@ function fallbackAnswer({ question, research, relevantJobs }) {
     lines.push('The live feeds returned no directly related items for this question.');
     lines.push('');
   }
-  if (relevantJobs.length) {
-    lines.push('**Open roles to look at on the board**');
+  const jobs = Array.isArray(jobsData?.jobs) ? jobsData.jobs : [];
+  const topSkills = countSkills(jobs).slice(0, 6);
+  if (jobs.length && topSkills.length) {
+    lines.push('**What the board shows right now**');
     lines.push('');
-    for (const job of relevantJobs) {
-      lines.push(`- ${mdLink(`${job.title} at ${job.company}`, job.url)} — ${job.location}${job.salary ? ` · ${job.salary}` : ''}`);
-    }
+    lines.push(`Across ${jobs.length} open roles, the most requested skills are ${topSkills.map((skill) => `${skill.name} (${skill.count} ${skill.count === 1 ? 'role' : 'roles'})`).join(', ')}.`);
     lines.push('');
   }
   lines.push('**A useful next step**');
   lines.push('');
-  lines.push('Write down the one decision you are trying to make, then read the first two sources above and note what would change your mind. If you want a synthesized answer, the site owner can add a free `GEMINI_API_KEY` or `GROQ_API_KEY` in the repository secrets.');
+  lines.push('Pick one gap between your current skills and the roles on the board, then spend one focused session on it this week. The free six-lesson course on the site covers the fundamentals in order.');
+  lines.push('');
+  lines.push('The site owner can switch on a synthesized answer by adding a free `GEMINI_API_KEY` or `GROQ_API_KEY` in the repository secrets.');
   return {
     answer: lines.join('\n'),
     keyPoints: [],
@@ -132,13 +153,9 @@ async function main() {
   }
   const question = cleanQuestion(issue);
   if (question.length < 8) {
-    await gh(`/repos/${OWNER}/${REPO_NAME}/issues/${ISSUE_NUMBER}/comments`, {
-      method: 'POST',
-      body: {
-        body: `${MARKER}\n### Field Agent\n\nPlease put a real question in the title after the \`[Ask]\` prefix, or edit this issue with a question of 8–420 characters. Example: \`[Ask] What skills should I learn first for a data engineering role?\`\n\nWhen the question is ready, reopen the issue or submit a new one.`,
-      },
-    });
+    await upsertComment(`${MARKER}\n### Field Agent\n\nPlease put a real question in the title after the \`[Ask]\` prefix, or edit this issue with a question of 8–420 characters. Example: \`[Ask] What skills should I learn first for a data engineering role?\`\n\nWhen the question is ready, reopen the issue or submit a new one.`);
     await setLabels(['agent-question']);
+    await removeLabel('agent-working');
     return;
   }
 
@@ -193,10 +210,10 @@ async function main() {
       result = { answer, keyPoints, nextSteps, sourceIds, mode: 'ai', provider: ai.provider, model: ai.model };
     } catch (error) {
       console.warn(`[answer] AI failed: ${String(error.message || error).slice(0, 250)}`);
-      result = fallbackAnswer({ question, research, relevantJobs });
+      result = fallbackAnswer({ research, jobsData });
     }
   } else {
-    result = fallbackAnswer({ question, research, relevantJobs });
+    result = fallbackAnswer({ research, jobsData });
   }
 
   const cited = research.items.filter((item) => result.sourceIds?.includes(item.ref));
@@ -219,7 +236,7 @@ async function main() {
     comment.push('**Your next move**');
     result.nextSteps.forEach((step, index) => comment.push(`${index + 1}. ${step}`));
   }
-  if (sources.length) {
+  if (result.mode === 'ai' && sources.length) {
     comment.push('');
     comment.push('**Sources**');
     for (const item of sources) {
@@ -239,11 +256,9 @@ async function main() {
     ? `*AI-assisted answer from live sources, checked against the site's job board on ${new Date().toISOString().slice(0, 10)}. Sources can be wrong or stale. Verify before acting. This is general information, not legal, financial, or career advice.*`
     : `*Source-first answer from the live feeds on ${new Date().toISOString().slice(0, 10)}. The AI writer is not switched on yet, so no synthesis was applied.*`);
 
-  await gh(`/repos/${OWNER}/${REPO_NAME}/issues/${ISSUE_NUMBER}/comments`, {
-    method: 'POST',
-    body: { body: comment.join('\n') },
-  });
+  await upsertComment(comment.join('\n'));
   await setLabels(['agent-question', 'agent-answered']);
+  await removeLabel('agent-working');
   await gh(`/repos/${OWNER}/${REPO_NAME}/issues/${ISSUE_NUMBER}`, {
     method: 'PATCH',
     body: { state: 'closed', state_reason: 'completed' },
@@ -254,11 +269,9 @@ async function main() {
 main().catch(async (error) => {
   console.error('[answer] failed:', error);
   try {
-    await gh(`/repos/${OWNER}/${REPO_NAME}/issues/${ISSUE_NUMBER}/comments`, {
-      method: 'POST',
-      body: { body: `${MARKER}\n### Field Agent\n\nI could not finish this research request because a live source or the AI writer failed. The repository owner can rerun the **Answer reader questions** workflow from the Actions tab. You can also reopen this issue or ask again later.` },
-    });
+    await upsertComment(`${MARKER}\n### Field Agent\n\nI could not finish this research request because a live source or the AI writer failed. The repository owner can rerun the **Answer reader questions** workflow from the Actions tab and enter issue #${ISSUE_NUMBER}. You can also reopen this issue or ask again later.`);
     await setLabels(['agent-question']);
+    await removeLabel('agent-working');
   } catch { /* best effort */ }
   process.exitCode = 1;
 });
