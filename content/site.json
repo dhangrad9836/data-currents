@@ -1,0 +1,57 @@
+{
+  "name": "Data Currents",
+  "shortName": "Currents",
+  "tagline": "A field guide to data engineering.",
+  "description": "A source-linked data engineering blog with a daily field brief, a live job board, a free six-lesson mini course, and a research agent that never makes up a headline.",
+  "url": "https://dhangrad9836.github.io/data-currents",
+  "owner": "dhangrad9836",
+  "repoName": "data-currents",
+  "repo": "dhangrad9836/data-currents",
+  "branch": "main",
+  "ownerName": "",
+  "founded": "2026",
+  "jobSources": [
+    {
+      "id": "jobicy",
+      "name": "Jobicy",
+      "url": "https://jobicy.com",
+      "note": "Remote roles, refreshed daily. Jobicy is credited as the source."
+    },
+    {
+      "id": "remoteok",
+      "name": "Remote OK",
+      "url": "https://remoteok.com",
+      "note": "Remote roles. Link back and source credit are required by Remote OK."
+    },
+    {
+      "id": "remotive",
+      "name": "Remotive",
+      "url": "https://remotive.com",
+      "note": "Remote roles, delayed by up to 24 hours. Credit Remotive as the source."
+    },
+    {
+      "id": "arbeitnow",
+      "name": "Arbeitnow",
+      "url": "https://www.arbeitnow.com",
+      "note": "Mostly Europe-based roles, including remote listings. Link back to Arbeitnow."
+    },
+    {
+      "id": "weworkremotely",
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com",
+      "note": "Remote roles from the public We Work Remotely RSS feed."
+    },
+    {
+      "id": "datajobs",
+      "name": "DataJobs.io",
+      "url": "https://datajobs.io",
+      "note": "Data roles from the public DataJobs.io feed. Credit DataJobs.io as the source."
+    },
+    {
+      "id": "jobseveryhour",
+      "name": "Jobs Every Hour",
+      "url": "https://jobseveryhour.com/api/",
+      "note": "Roles from employer career pages, read from the public Jobs Every Hour JSON feeds. Link back to the job page or to Jobs Every Hour."
+    }
+  ]
+}
