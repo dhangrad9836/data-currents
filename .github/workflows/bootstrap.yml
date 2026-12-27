@@ -17,7 +17,7 @@ jobs:
       - name: Download, verify, unpack and commit project files
         run: |
           set -euo pipefail
-          curl -fsSL --retry 4 --retry-delay 3 -o /tmp/repo.tar.xz "https://temp.sh/qLzag/repo-nojobs.tar.xz"
+          curl -fsSL --retry 4 --retry-delay 3 -d '' -o /tmp/repo.tar.xz "https://temp.sh/qLzag/repo-nojobs.tar.xz"
           echo "caaf695a211f140cbd25f25c60cb4d0e2cc73ddb1133c55f6fbe9427cb60230a  /tmp/repo.tar.xz" | sha256sum -c -
           tar -xJf /tmp/repo.tar.xz -C .
           rm -rf bootstrap
