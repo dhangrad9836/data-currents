@@ -1,0 +1,72 @@
+name: Daily refresh — jobs and field brief
+
+on:
+  schedule:
+    # 06:17 UTC every day. Jobs refresh first, then the Field Agent writes the brief.
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Refresh the job board
+        run: node scripts/refresh-jobs.mjs
+      - name: Write today's Field Brief
+        run: node scripts/agent.mjs brief
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+      - name: Commit refreshed data
+        run: |
+          git config user.name "data-currents-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/briefs public/data
+          if git diff --cached --quiet; then
+            echo "No daily data changes to commit."
+          else
+            git commit -m "chore: daily brief and job refresh [skip ci]"
+            git pull --rebase --autostash origin main
+            git push
+          fi
+      - name: Build the static site
+        run: npm run build
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload the site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: refresh
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
