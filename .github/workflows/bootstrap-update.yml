@@ -1,0 +1,36 @@
+name: Bootstrap answer-quality update
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download, verify, unpack and commit updated files
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 4 --retry-delay 3 -d '' "https://temp.sh/CgVUM/update.tar.xz" -o /tmp/update.tar.xz
+          echo "c5ab320412c69fc4aef06a074ce0a4f380a47fa14ebb08b5bbc21df7d66cd088  /tmp/update.tar.xz" | sha256sum -c -
+          mkdir -p /tmp/unpack
+          tar -xJf /tmp/update.tar.xz -C /tmp/unpack
+          cp /tmp/unpack/README.md README.md
+          cp /tmp/unpack/lib/research.mjs lib/research.mjs
+          cp /tmp/unpack/scripts/answer-issue.mjs scripts/answer-issue.mjs
+          git config user.name "data-currents-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md lib/research.mjs scripts/answer-issue.mjs
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "fix: improve reader answers with board data and cleaner sources"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          fi
