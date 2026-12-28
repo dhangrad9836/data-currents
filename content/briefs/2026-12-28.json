@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-28",
+  "title": "Field Brief · 2026-12-28",
+  "shortRead": "8 sources were scanned and 10 fresh items were kept. Here are the three currents worth your attention, the hiring signal from the board, and one move for this week.",
+  "currents": [
+    {
+      "title": "I Built 60 Data Engineering Skills for AI Coding Agents — Here's Why, and What They Don't Do Yet",
+      "whatChanged": "DataEngineer Hub published this on 2026-12-27.",
+      "whyItMatters": "60 portable SKILL.md agent skills for data engineering — Snowflake, dbt, Airflow, SQL, Spark, Kafka and AWS — with guardrails, exact commands and verification steps. Free, MIT, install in one command.",
+      "action": "Read the source and note one implication for your stack or your next project.",
+      "sourceIds": [
+        4
+      ]
+    },
+    {
+      "title": "Show HN: Recovering your data from an undocumented file format using only vizbin",
+      "whatChanged": "Hacker News published this on 2026-12-22.",
+      "whyItMatters": "34 points · 18 comments on Hacker News",
+      "action": "Read the source and note one implication for your stack or your next project.",
+      "sourceIds": [
+        7
+      ]
+    },
+    {
+      "title": "Amazon Athena and DuckDB: AWS Rebuilds Serverless SQL on an Open-Source Engine",
+      "whatChanged": "DataStackSignals published this on 2026-12-05.",
+      "whyItMatters": "Lightweight, embeddable analytical engines are moving from local notebooks into managed cloud services, changing assumptions about how much infrastructure interactive analytics requires.",
+      "action": "Read the source and note one implication for your stack or your next project.",
+      "sourceIds": [
+        8
+      ]
+    }
+  ],
+  "hiringSignal": {
+    "headline": "11 new to the board · 124 roles tracked",
+    "body": "Data Engineering is the largest group, with 73 of 124 listings. 36% are marked remote. Most-mentioned skills: Python, SQL, Data Modeling, Airflow, dbt. Skill counts come from listing text, so treat them as a signal, not a census."
+  },
+  "transitionMove": {
+    "title": "Translate your current job into pipeline language",
+    "body": "If you are moving from analytics, operations, or backend work, your experience already maps to data engineering. The missing piece is naming the engineering evidence.",
+    "exercise": "Rewrite one resume bullet as: input, failure you handled, safeguard you added, and measurable outcome. Keep it truthful."
+  },
+  "oneThingToTry": "Ask a more experienced engineer for one specific critique of your project README.",
+  "mode": "digest",
+  "provider": null,
+  "model": null,
+  "note": null,
+  "generatedAt": "2026-12-28T16:28:57.736Z",
+  "scanned": 8,
+  "rawCount": 500,
+  "jobStats": {
+    "total": 124,
+    "newCount": 11,
+    "remoteShare": 36,
+    "topFamily": "Data Engineering",
+    "topSkills": [
+      {
+        "name": "Python",
+        "count": 38
+      },
+      {
+        "name": "SQL",
+        "count": 36
+      },
+      {
+        "name": "Data Modeling",
+        "count": 25
+      },
+      {
+        "name": "Airflow",
+        "count": 24
+      },
+      {
+        "name": "dbt",
+        "count": 21
+      },
+      {
+        "name": "Spark",
+        "count": 20
+      }
+    ]
+  },
+  "sources": [
+    {
+      "ref": 4,
+      "title": "I Built 60 Data Engineering Skills for AI Coding Agents — Here's Why, and What They Don't Do Yet",
+      "url": "https://dataengineerhub.blog/articles/data-engineering-agent-skills/",
+      "source": "DataEngineer Hub",
+      "via": null,
+      "publishedAt": "2026-12-27T06:30:00.000Z",
+      "snippet": "60 portable SKILL.md agent skills for data engineering — Snowflake, dbt, Airflow, SQL, Spark, Kafka and AWS — with guardrails, exact commands and verification steps. Free, MIT, install in one command."
+    },
+    {
+      "ref": 7,
+      "title": "Show HN: Recovering your data from an undocumented file format using only vizbin",
+      "url": "https://github.com/scottvr/vizbin",
+      "source": "Hacker News",
+      "via": null,
+      "publishedAt": "2026-12-22T09:53:39Z",
+      "snippet": "34 points · 18 comments on Hacker News"
+    },
+    {
+      "ref": 8,
+      "title": "Amazon Athena and DuckDB: AWS Rebuilds Serverless SQL on an Open-Source Engine",
+      "url": "https://datastacksignals.com/insights/amazon-athena-duckdb-open-source-engine",
+      "source": "DataStackSignals",
+      "via": null,
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "snippet": "Lightweight, embeddable analytical engines are moving from local notebooks into managed cloud services, changing assumptions about how much infrastructure interactive analytics requires."
+    },
+    {
+      "ref": 3,
+      "title": "Snowflake vs Databricks: $2 AI Credit vs 28-Day Trial",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYm5EREVlLXlKekFvRXNrVS15SkczQ09xNDhNRlNEUGd2NXVNT2RzRHo4RjlmWUtzbTFNU1JGaWlISjlaWFo0dGJMbDd4Rm4ycGxyOUpMVGJjWEtreXJvMzhYcWdDRTRsQWdKZEZlNWhTVV9jVnl1ajJXd1FEVFNBVE1UYnA1WlZkd0pVMG1tMlk?oc=5",
+      "source": "shattered.io",
+      "via": "Google News",
+      "publishedAt": "2026-12-27T22:53:52.000Z",
+      "snippet": "Snowflake vs Databricks: $2 AI Credit vs 28-Day Trial shattered.io"
+    },
+    {
+      "ref": 5,
+      "title": "Data Stack Weekly #2: Inventory Is Not Authority",
+      "url": "https://dataengineerhub.blog/articles/data-stack-weekly-2-inventory-is-not-authority/",
+      "source": "DataEngineer Hub",
+      "via": null,
+      "publishedAt": "2026-12-25T14:00:00.000Z",
+      "snippet": "Issue #2 of Data Stack Weekly: inventory is not authority — discovery lag, data-quality memory versus judgement, quarantine reconciliation, orchestration granularity, batch scoring as a table contract, and pricing the Gold table."
+    },
+    {
+      "ref": 6,
+      "title": "dbt MCP Server: Lineage, Model Health and Semantic Metrics for Agents",
+      "url": "https://dataengineerhub.blog/articles/dbt-mcp-server-snowflake-semantic-layer/",
+      "source": "DataEngineer Hub",
+      "via": null,
+      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "snippet": "What the dbt MCP server exposes to agents — lineage, model health and Semantic Layer metrics — how it differs from the Snowflake MCP server, and the guardrails to set before connecting a client."
+    },
+    {
+      "ref": 9,
+      "title": "AWS Context: A Managed Context Graph for Enterprise AI Agents Reaches General Availability",
+      "url": "https://datastacksignals.com/insights/aws-context-managed-context-graph-enterprise-ai-agents",
+      "source": "DataStackSignals",
+      "via": null,
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "snippet": "Business context for AI agents is becoming a managed cloud service, with access governed by existing identity controls and answers traceable to their sources."
+    },
+    {
+      "ref": 10,
+      "title": "BigQuery AI Functions: Structured Analysis of Unstructured Data Moves into SQL",
+      "url": "https://datastacksignals.com/insights/bigquery-ai-functions-unstructured-data-sql",
+      "source": "DataStackSignals",
+      "via": null,
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "snippet": "Turning documents, text and logs into structured, analysable data is becoming a SQL task inside the warehouse rather than a separate processing pipeline."
+    }
+  ]
+}
