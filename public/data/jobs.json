@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-31T14:26:00.454Z",
+  "generatedAt": "2027-01-01T14:53:31.090Z",
   "meta": {
-    "generatedAt": "2026-12-31T14:26:00.454Z",
-    "date": "2026-12-31",
-    "total": 232,
-    "newCount": 40,
-    "remoteCount": 71,
-    "remoteShare": 31,
-    "companyCount": 199,
+    "generatedAt": "2027-01-01T14:53:31.090Z",
+    "date": "2027-01-01",
+    "total": 266,
+    "newCount": 34,
+    "remoteCount": 74,
+    "remoteShare": 28,
+    "companyCount": 221,
     "sourceCounts": {
-      "jobseveryhour": 47,
-      "arbeitnow": 39,
-      "datajobs": 99,
-      "jobicy": 33,
-      "weworkremotely": 14
+      "arbeitnow": 46,
+      "datajobs": 114,
+      "jobicy": 36,
+      "jobseveryhour": 57,
+      "weworkremotely": 13
     },
     "familyCounts": {
-      "Data Engineering": 156,
-      "Analytics Engineering": 36,
-      "Platform & Architecture": 29,
-      "DataOps & Reliability": 11
+      "Data Engineering": 179,
+      "Analytics Engineering": 43,
+      "Platform & Architecture": 32,
+      "DataOps & Reliability": 12
     },
     "regionCounts": {
-      "Worldwide": 14,
-      "Europe": 47,
-      "Other": 93,
-      "North America": 59,
-      "Latin America": 7,
-      "Asia-Pacific": 8,
-      "Middle East & Africa": 4
+      "Europe": 54,
+      "Other": 110,
+      "Worldwide": 15,
+      "North America": 63,
+      "Asia-Pacific": 12,
+      "Middle East & Africa": 5,
+      "Latin America": 7
     },
     "levelCounts": {
-      "Mid": 114,
-      "Senior": 76,
-      "Junior": 2,
-      "Lead": 38,
+      "Senior": 86,
+      "Mid": 133,
+      "Lead": 42,
+      "Junior": 3,
       "Internship": 2
     },
     "typeCounts": {
-      "Full-time": 215,
+      "Full-time": 249,
       "Contract": 14,
       "Part-time": 1,
       "Internship": 2
@@ -46,65 +46,65 @@
     "skills": [
       {
         "name": "Python",
-        "count": 75
+        "count": 82
       },
       {
         "name": "SQL",
-        "count": 67
+        "count": 74
       },
       {
         "name": "Airflow",
-        "count": 43
+        "count": 45
       },
       {
         "name": "Data Modeling",
-        "count": 43
+        "count": 45
       },
       {
         "name": "dbt",
-        "count": 38
+        "count": 40
       },
       {
         "name": "AWS",
-        "count": 37
-      },
-      {
-        "name": "Spark",
-        "count": 31
+        "count": 38
       },
       {
         "name": "Data Quality",
-        "count": 31
+        "count": 37
       },
       {
         "name": "Snowflake",
-        "count": 29
+        "count": 32
+      },
+      {
+        "name": "Spark",
+        "count": 32
       },
       {
         "name": "Databricks",
-        "count": 28
+        "count": 30
       },
       {
         "name": "Kafka",
-        "count": 24
+        "count": 25
       },
       {
         "name": "Kubernetes",
         "count": 23
       },
       {
-        "name": "Terraform",
-        "count": 19
+        "name": "PostgreSQL",
+        "count": 22
       },
       {
-        "name": "PostgreSQL",
+        "name": "GCP",
         "count": 19
       }
     ],
     "fetched": {
-      "raw": 1877,
-      "rejected": 1732,
-      "matched": 102,
+      "raw": 1850,
+      "rejected": 1701,
+      "matched": 105,
       "firstRun": false,
       "errors": []
     },
@@ -114,7 +114,7 @@
         "name": "Jobicy",
         "url": "https://jobicy.com",
         "note": "Remote roles, refreshed daily. Jobicy is credited as the source.",
-        "count": 33
+        "count": 36
       },
       {
         "id": "remoteok",
@@ -135,33 +135,901 @@
         "name": "Arbeitnow",
         "url": "https://www.arbeitnow.com",
         "note": "Mostly Europe-based roles, including remote listings. Link back to Arbeitnow.",
-        "count": 39
+        "count": 46
       },
       {
         "id": "weworkremotely",
         "name": "We Work Remotely",
         "url": "https://weworkremotely.com",
         "note": "Remote roles from the public We Work Remotely RSS feed.",
-        "count": 14
+        "count": 13
       },
       {
         "id": "datajobs",
         "name": "DataJobs.io",
         "url": "https://datajobs.io",
         "note": "Data roles from the public DataJobs.io feed. Credit DataJobs.io as the source.",
-        "count": 99
+        "count": 114
       },
       {
         "id": "jobseveryhour",
         "name": "Jobs Every Hour",
         "url": "https://jobseveryhour.com/api/",
         "note": "Roles from employer career pages, read from the public Jobs Every Hour JSON feeds. Link back to the job page or to Jobs Every Hour.",
-        "count": 47
+        "count": 57
       }
     ],
     "attribution": "Listings link to their original source. Jobicy, Remote OK, Remotive, Arbeitnow, We Work Remotely, DataJobs.io and Jobs Every Hour are credited as sources. Confirm details at the source before applying."
   },
   "jobs": [
+    {
+      "id": "job-f275d674e0c8f90b",
+      "source": "arbeitnow",
+      "sourceId": "arbeitnow-senior-data-engineer-london-2833",
+      "title": "Senior Data Engineer",
+      "company": "Quantum",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/senior-data-engineer-london-2833",
+      "location": "London",
+      "remote": false,
+      "region": "Europe",
+      "jobType": "Full-time",
+      "level": "Senior",
+      "family": "Data Engineering",
+      "salary": null,
+      "postedAt": "2027-01-01T09:40:11.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Technology"
+      ],
+      "skills": [
+        "SQL",
+        "GCP",
+        "Data Quality",
+        "BigQuery"
+      ],
+      "snippet": "Our CompanyAt Quantum, we connect brands with the right people at the right moment, wherever the decision happens.We do it by understanding intent better than anyone else and building audiences that come back to us dire…",
+      "dedupeKey": "quantum|senior data engineer"
+    },
+    {
+      "id": "job-3b0e70cc5048f4f8",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085565",
+      "title": "Data Engineer",
+      "company": "TDIndustries",
+      "url": "https://datajobs.io/job/data-engineer-1085565",
+      "location": "Hybrid · Dallas, TX",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Data Engineering",
+      "salary": null,
+      "postedAt": "2027-01-01T08:29:58.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "hybrid"
+      ],
+      "skills": [],
+      "snippet": "Data Engineer at TDIndustries. hybrid role in Data.",
+      "dedupeKey": "tdindustries|data engineer"
+    },
+    {
+      "id": "job-b9d77a542da0a92a",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085564",
+      "title": "Data Engineer, Ground Network Engineering",
+      "company": "SpaceX",
+      "url": "https://datajobs.io/job/data-engineer-ground-network-engineering-1085564",
+      "location": "Hybrid · Redmond, WA",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Data Engineering",
+      "salary": "$140k–200k / yr",
+      "postedAt": "2027-01-01T08:29:37.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "hybrid"
+      ],
+      "skills": [],
+      "snippet": "Data Engineer, Ground Network Engineering at SpaceX. hybrid role in Data.",
+      "dedupeKey": "spacex|data engineer ground network engineering"
+    },
+    {
+      "id": "job-bdaa90660580bac3",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085563",
+      "title": "Mid Level Software and Data Engineer",
+      "company": "Trinzic",
+      "url": "https://datajobs.io/job/mid-level-software-and-data-engineer-1085563",
+      "location": "San Antonio, TX",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Data Engineering",
+      "salary": null,
+      "postedAt": "2027-01-01T08:29:18.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "onsite"
+      ],
+      "skills": [],
+      "snippet": "Mid Level Software and Data Engineer at Trinzic. onsite role in Data.",
+      "dedupeKey": "trinzic|mid level software and data engineer"
+    },
+    {
+      "id": "job-563d08fa86bea80d",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085562",
+      "title": "Analytics Engineer II",
+      "company": "HCA Healthcare",
+      "url": "https://datajobs.io/job/analytics-engineer-ii-1085562",
+      "location": "Nashville, TN",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Analytics Engineering",
+      "salary": null,
+      "postedAt": "2027-01-01T08:28:56.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "onsite"
+      ],
+      "skills": [],
+      "snippet": "Analytics Engineer II at HCA Healthcare. onsite role in Data.",
+      "dedupeKey": "hca healthcare|analytics engineer ii"
+    },
+    {
+      "id": "job-797ed9f761f16925",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085561",
+      "title": "Senior Hadoop Data Engineer",
+      "company": "CGI Group, Inc.",
+      "url": "https://datajobs.io/job/senior-hadoop-data-engineer-1085561",
+      "location": "Pittsburgh, PA",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Senior",
+      "family": "Data Engineering",
+      "salary": "$71k–161k / yr",
+      "postedAt": "2027-01-01T08:28:33.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "onsite"
+      ],
+      "skills": [],
+      "snippet": "Senior Hadoop Data Engineer at CGI Group, Inc.. onsite role in Data.",
+      "dedupeKey": "cgi group inc|senior hadoop data engineer"
+    },
+    {
+      "id": "job-10a2c7bccdddb040",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085560",
+      "title": "Senior AI/ML Data Engineer",
+      "company": "CGI Group, Inc.",
+      "url": "https://datajobs.io/job/senior-ai-ml-data-engineer-1085560",
+      "location": "Lafayette, LA",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Senior",
+      "family": "Data Engineering",
+      "salary": "$105k–183k / yr",
+      "postedAt": "2027-01-01T08:28:13.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "onsite"
+      ],
+      "skills": [],
+      "snippet": "Senior AI/ML Data Engineer at CGI Group, Inc.. onsite role in Data.",
+      "dedupeKey": "cgi group inc|senior ai ml data engineer"
+    },
+    {
+      "id": "job-431185c6fd44ff6e",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085559",
+      "title": "Sr. SQL Server Data Engineer",
+      "company": "CGI Group, Inc.",
+      "url": "https://datajobs.io/job/sr-sql-server-data-engineer-1085559",
+      "location": "Cleveland, OH",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Senior",
+      "family": "Data Engineering",
+      "salary": "$92k–203k / yr",
+      "postedAt": "2027-01-01T08:27:52.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "onsite"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "snippet": "Sr. SQL Server Data Engineer at CGI Group, Inc.. onsite role in Data.",
+      "dedupeKey": "cgi group inc|sr sql server data engineer"
+    },
+    {
+      "id": "job-4ab17bbed193272b",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085558",
+      "title": "Senior Data Engineer",
+      "company": "CGI Group, Inc.",
+      "url": "https://datajobs.io/job/senior-data-engineer-1085558",
+      "location": "Hybrid · Prince George's County, MD",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Senior",
+      "family": "Data Engineering",
+      "salary": "$116k–252k / yr",
+      "postedAt": "2027-01-01T08:27:32.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "hybrid",
+        "remote"
+      ],
+      "skills": [],
+      "snippet": "Senior Data Engineer at CGI Group, Inc.. hybrid role in Data.",
+      "dedupeKey": "cgi group inc|senior data engineer"
+    },
+    {
+      "id": "job-0ce6bddce0a83a0a",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085557",
+      "title": "Lead Data Engineer",
+      "company": "Genworth",
+      "url": "https://datajobs.io/job/lead-data-engineer-1085557",
+      "location": "Regional remote",
+      "remote": true,
+      "region": "Worldwide",
+      "jobType": "Full-time",
+      "level": "Lead",
+      "family": "Data Engineering",
+      "salary": "$129k–249k / yr",
+      "postedAt": "2027-01-01T08:27:06.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "remote"
+      ],
+      "skills": [],
+      "snippet": "Lead Data Engineer at Genworth. remote role in Data.",
+      "dedupeKey": "genworth|lead data engineer"
+    },
+    {
+      "id": "job-94564bbbf717b2a6",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085556",
+      "title": "Lead Data & Analytics Engineer",
+      "company": "CGI Group, Inc.",
+      "url": "https://datajobs.io/job/lead-data-analytics-engineer-1085556",
+      "location": "Hybrid · Nashville, TN",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Lead",
+      "family": "Analytics Engineering",
+      "salary": "$92k–203k / yr",
+      "postedAt": "2027-01-01T08:26:45.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "hybrid"
+      ],
+      "skills": [],
+      "snippet": "Lead Data & Analytics Engineer at CGI Group, Inc.. hybrid role in Data.",
+      "dedupeKey": "cgi group inc|lead data analytics engineer"
+    },
+    {
+      "id": "job-01fe42832585de46",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085554",
+      "title": "Data Engineer",
+      "company": "CGI Group, Inc.",
+      "url": "https://datajobs.io/job/data-engineer-1085554",
+      "location": "Oregon",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Data Engineering",
+      "salary": "$92k–224k / yr",
+      "postedAt": "2027-01-01T08:26:04.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "onsite"
+      ],
+      "skills": [],
+      "snippet": "Data Engineer at CGI Group, Inc.. onsite role in Data.",
+      "dedupeKey": "cgi group inc|data engineer"
+    },
+    {
+      "id": "job-31de8ea97fb608d2",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085553",
+      "title": "Analytics Engineer III",
+      "company": "Northwestern Mutual",
+      "url": "https://datajobs.io/job/analytics-engineer-iii-1085553",
+      "location": "Hybrid · Milwaukee, WI",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Analytics Engineering",
+      "salary": "$98k–170k / yr",
+      "postedAt": "2027-01-01T08:25:45.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "hybrid"
+      ],
+      "skills": [],
+      "snippet": "Analytics Engineer III at Northwestern Mutual. hybrid role in Data.",
+      "dedupeKey": "northwestern mutual|analytics engineer iii"
+    },
+    {
+      "id": "job-c051905302434a93",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085552",
+      "title": "Data Engineer I",
+      "company": "Northwestern Mutual",
+      "url": "https://datajobs.io/job/data-engineer-i-1085552",
+      "location": "Hybrid · Milwaukee, WI",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Data Engineering",
+      "salary": "$76k–130k / yr",
+      "postedAt": "2027-01-01T08:25:27.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "hybrid"
+      ],
+      "skills": [],
+      "snippet": "Data Engineer I at Northwestern Mutual. hybrid role in Data.",
+      "dedupeKey": "northwestern mutual|data engineer i"
+    },
+    {
+      "id": "job-93a7417c556d5fcc",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085551",
+      "title": "Data Engineer II",
+      "company": "Northwestern Mutual",
+      "url": "https://datajobs.io/job/data-engineer-ii-1085551",
+      "location": "Hybrid · Milwaukee, WI",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Data Engineering",
+      "salary": "$89k–154k / yr",
+      "postedAt": "2027-01-01T08:25:13.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "hybrid"
+      ],
+      "skills": [],
+      "snippet": "Data Engineer II at Northwestern Mutual. hybrid role in Data.",
+      "dedupeKey": "northwestern mutual|data engineer ii"
+    },
+    {
+      "id": "job-3905044f32ab2eb5",
+      "source": "arbeitnow",
+      "sourceId": "arbeitnow-data-engineer-iii-fmx-london-46445",
+      "title": "Data Engineer III - FMX",
+      "company": "Fanaticsfbg",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/data-engineer-iii-fmx-london-46445",
+      "location": "London",
+      "remote": false,
+      "region": "Europe",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Data Engineering",
+      "salary": null,
+      "postedAt": "2027-01-01T06:55:21.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Gaming - Core Data"
+      ],
+      "skills": [
+        "Python",
+        "SQL",
+        "Airflow",
+        "Snowflake",
+        "Databricks",
+        "Data Quality"
+      ],
+      "snippet": "<div class=\"content-intro\"><h2 class=\"job-details__description-header text-color-secondary font-family-secondary\" data-bind=\"i18n: 'job-details.employer-description-title'\">About Us</h2> <div class=\"job-details__descrip…",
+      "dedupeKey": "fanaticsfbg|data engineer iii fmx"
+    },
+    {
+      "id": "job-9bb5bb7413f2077a",
+      "source": "jobicy",
+      "sourceId": "jobicy-174146",
+      "title": "Principal Data Architect",
+      "company": "ParetoHealth",
+      "url": "https://jobicy.com/jobs/174146-principal-data-architect-2",
+      "location": "USA",
+      "remote": true,
+      "region": "North America",
+      "jobType": "Full-time",
+      "level": "Lead",
+      "family": "Platform & Architecture",
+      "salary": null,
+      "postedAt": "2027-01-01T06:17:18.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data Science & Analytics",
+        "Full-Time"
+      ],
+      "skills": [
+        "dbt",
+        "Snowflake",
+        "Databricks",
+        "Kafka",
+        "Data Modeling",
+        "Data Quality",
+        "LLM"
+      ],
+      "snippet": "About ParetoHealth ParetoHealth is redefining the way employers fund healthcare. As the largest and fastest-growing benefits captive in the United States, we help thousands of small and midsize employers take control of…",
+      "dedupeKey": "paretohealth|principal data architect"
+    },
+    {
+      "id": "job-37abd0602d3bba44",
+      "source": "arbeitnow",
+      "sourceId": "arbeitnow-senior-oracle-data-warehouse-bi-developer-karlsruhe-17738",
+      "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-17738",
+      "location": "Karlsruhe, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "region": "Europe",
+      "jobType": "Full-time",
+      "level": "Senior",
+      "family": "DataOps & Reliability",
+      "salary": null,
+      "postedAt": "2027-01-01T00:31:54.000Z",
+      "firstSeen": "2026-12-27T18:51:59.000Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Customer Cluster Finance"
+      ],
+      "skills": [
+        "Python",
+        "SQL"
+      ],
+      "snippet": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum su…",
+      "dedupeKey": "virtual7 gmbh|senior oracle data warehouse bi developer m w d"
+    },
+    {
+      "id": "job-fba7cf26f3dbc2f1",
+      "source": "arbeitnow",
+      "sourceId": "arbeitnow-remote-data-analytics-engineer-bonn-237718",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
+      "location": "Homeoffice",
+      "remote": true,
+      "region": "Europe",
+      "jobType": "Contract",
+      "level": "Mid",
+      "family": "Analytics Engineering",
+      "salary": null,
+      "postedAt": "2027-01-01T00:31:54.000Z",
+      "firstSeen": "2026-12-27T18:51:59.000Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "skills": [
+        "Python",
+        "Airflow",
+        "Flink",
+        "Kubernetes",
+        "PostgreSQL",
+        "Iceberg",
+        "CI/CD"
+      ],
+      "snippet": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspar…",
+      "dedupeKey": "virtual7 gmbh|data analytics engineer m w d"
+    },
+    {
+      "id": "job-27e22b94c7e2040b",
+      "source": "jobseveryhour",
+      "sourceId": "jseh-senior-data-engineer-remarcable-inc",
+      "title": "Senior Data Engineer",
+      "company": "Remarcable",
+      "url": "https://jobseveryhour.com/job/senior-data-engineer-remarcable-inc/",
+      "location": "Vancouver, BC (Hybrid)",
+      "remote": false,
+      "region": "North America",
+      "jobType": "Full-time",
+      "level": "Senior",
+      "family": "Data Engineering",
+      "salary": "CA$150K - CA$210K",
+      "postedAt": "2027-01-01T00:24:36.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Engineering"
+      ],
+      "skills": [],
+      "snippet": "Senior Data Engineer at Remarcable. Engineering.",
+      "dedupeKey": "remarcable|senior data engineer"
+    },
+    {
+      "id": "job-409480076b348529",
+      "source": "jobseveryhour",
+      "sourceId": "jseh-associate-analytics-engineer-remarcable-inc",
+      "title": "Associate Analytics Engineer",
+      "company": "Remarcable",
+      "url": "https://jobseveryhour.com/job/associate-analytics-engineer-remarcable-inc/",
+      "location": "Vancouver, BC (Hybrid)",
+      "remote": false,
+      "region": "North America",
+      "jobType": "Full-time",
+      "level": "Junior",
+      "family": "Analytics Engineering",
+      "salary": "CA$91K - CA$119K",
+      "postedAt": "2027-01-01T00:21:52.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Engineering"
+      ],
+      "skills": [],
+      "snippet": "Associate Analytics Engineer at Remarcable. Engineering.",
+      "dedupeKey": "remarcable|associate analytics engineer"
+    },
+    {
+      "id": "job-4fed5b6d71eacd12",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085390",
+      "title": "Sr. Snowflake Data Engineer",
+      "company": "Wipro Limited",
+      "url": "https://datajobs.io/job/sr-snowflake-data-engineer-1085390",
+      "location": "Dallas, TX",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Senior",
+      "family": "Data Engineering",
+      "salary": "$80k–158k / yr",
+      "postedAt": "2027-01-01T00:20:17.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "onsite"
+      ],
+      "skills": [
+        "Snowflake"
+      ],
+      "snippet": "Sr. Snowflake Data Engineer at Wipro Limited. onsite role in Data.",
+      "dedupeKey": "wipro limited|sr snowflake data engineer"
+    },
+    {
+      "id": "job-94aeaa39ed1f52ce",
+      "source": "jobicy",
+      "sourceId": "jobicy-174071",
+      "title": "Senior Software Engineer, Data Infrastructure (RDBMS)",
+      "company": "TRM Labs",
+      "url": "https://jobicy.com/jobs/174071-senior-software-engineer-data-infrastructure-rdbms-2",
+      "location": "Canada, USA",
+      "remote": true,
+      "region": "North America",
+      "jobType": "Full-time",
+      "level": "Senior",
+      "family": "Platform & Architecture",
+      "salary": "$200k–220k / yr",
+      "postedAt": "2027-01-01T00:11:32.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "DevOps & Infrastructure",
+        "Full-Time"
+      ],
+      "skills": [
+        "Python",
+        "SQL",
+        "PostgreSQL",
+        "Go",
+        "Airbyte",
+        "Fivetran",
+        "LLM"
+      ],
+      "snippet": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build…",
+      "dedupeKey": "trm labs|senior software engineer data infrastructure rdbms"
+    },
+    {
+      "id": "job-6c82761a47cf780f",
+      "source": "jobicy",
+      "sourceId": "jobicy-174069",
+      "title": "Head of Analytics Engineering",
+      "company": "ClassDojo",
+      "url": "https://jobicy.com/jobs/174069-head-of-analytics-engineering",
+      "location": "USA",
+      "remote": true,
+      "region": "North America",
+      "jobType": "Full-time",
+      "level": "Lead",
+      "family": "Analytics Engineering",
+      "salary": "$243k–320k / yr",
+      "postedAt": "2027-01-01T00:11:31.000Z",
+      "firstSeen": "2026-12-19T10:40:07.000Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data Science & Analytics",
+        "Full-Time",
+        "Full-Stack Programming"
+      ],
+      "skills": [
+        "SQL",
+        "Airflow",
+        "dbt",
+        "Data Modeling"
+      ],
+      "snippet": "ClassDojo's goal is to give every child on Earth an education they love. We started by building a powerful network for communication. ClassDojo’s flagship app is the #1 communication app connecting K-12 teachers, childr…",
+      "dedupeKey": "classdojo|head of analytics engineering"
+    },
+    {
+      "id": "job-c00be8284695ddb7",
+      "source": "jobseveryhour",
+      "sourceId": "jseh-lead-data-engineer-northbay-solutions-3",
+      "title": "Lead Data Engineer",
+      "company": "NorthBay Solutions",
+      "url": "https://jobseveryhour.com/job/lead-data-engineer-northbay-solutions-3/",
+      "location": "Islamabad, Pakistan",
+      "remote": false,
+      "region": "Asia-Pacific",
+      "jobType": "Full-time",
+      "level": "Lead",
+      "family": "Data Engineering",
+      "salary": null,
+      "postedAt": "2027-01-01T00:00:00.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Engineering"
+      ],
+      "skills": [],
+      "snippet": "Lead Data Engineer at NorthBay Solutions. Engineering.",
+      "dedupeKey": "northbay solutions|lead data engineer"
+    },
+    {
+      "id": "job-13d0181b9bc3749e",
+      "source": "jobseveryhour",
+      "sourceId": "jseh-data-engineer-ground-network-engineering-gateway-spacex-2",
+      "title": "Data Engineer, Ground Network Engineering (Gateway)",
+      "company": "SpaceX",
+      "url": "https://jobseveryhour.com/job/data-engineer-ground-network-engineering-gateway-spacex-2/",
+      "location": "Redmond, WA",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Data Engineering",
+      "salary": "$140K - $165K",
+      "postedAt": "2026-12-31T23:27:19.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Engineering"
+      ],
+      "skills": [],
+      "snippet": "Data Engineer, Ground Network Engineering (Gateway) at SpaceX. Engineering.",
+      "dedupeKey": "spacex|data engineer ground network engineering gateway"
+    },
+    {
+      "id": "job-a35a3c36fd6d19db",
+      "source": "arbeitnow",
+      "sourceId": "arbeitnow-software-engineer-knowledge-engine-data-infrastructure-zurich-69746",
+      "title": "Software Engineer, Knowledge Engine – Data Infrastructure",
+      "company": "Exa",
+      "url": "https://www.arbeitnow.ch/jobs/companies/exa/software-engineer-knowledge-engine-data-infrastructure-zurich-69746",
+      "location": "Zurich",
+      "remote": false,
+      "region": "Europe",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Platform & Architecture",
+      "salary": null,
+      "postedAt": "2026-12-31T21:40:12.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Engineering"
+      ],
+      "skills": [
+        "Python",
+        "Spark",
+        "Data Quality",
+        "Iceberg",
+        "Delta Lake"
+      ],
+      "snippet": "About ExaExa is going beyond the web to organize all of the world’s information.We built our own search index and retrieval models from scratch. Today, more than 1,000,000 developers and 8,000 customers build on Exa, in…",
+      "dedupeKey": "exa|software engineer knowledge engine data infrastructure"
+    },
+    {
+      "id": "job-d9278be29ca788b1",
+      "source": "arbeitnow",
+      "sourceId": "arbeitnow-tracking-analytics-engineer-koln-278441",
+      "title": "TRACKING & ANALYTICS ENGINEER (m/w/d)",
+      "company": "Rausgegangen GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/tracking-analytics-engineer-koln-278441",
+      "location": "Köln",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Analytics Engineering",
+      "salary": null,
+      "postedAt": "2026-12-31T21:32:40.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "tracking",
+        "analytics",
+        "engineer",
+        "tech",
+        "data scientist",
+        "product"
+      ],
+      "skills": [
+        "Python",
+        "SQL",
+        "Airflow",
+        "dbt",
+        "PostgreSQL"
+      ],
+      "snippet": "Wir suchen dich!Wir bauen die großartigste unabhängige Eventplattform der Welt. Und wir glauben, dass (R)ausgehen uns zu besseren Menschen macht. Unser Ziel ist es, Menschen vom Sofa in die Venues dieser Welt zu bringen…",
+      "dedupeKey": "rausgegangen gmbh|tracking analytics engineer m w d"
+    },
+    {
+      "id": "job-fe2794cdda1aa344",
+      "source": "arbeitnow",
+      "sourceId": "arbeitnow-senior-geospatial-data-engineer-government-solutions-liveeo-gmbh-berlin-office-hybrid-450794",
+      "title": "Senior Geospatial Data Engineer - Government Solutions (f/m/x)",
+      "company": "LiveEO GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-geospatial-data-engineer-government-solutions-liveeo-gmbh-berlin-office-hybrid-450794",
+      "location": "LiveEO GmbH Berlin Office (Hybrid)",
+      "remote": false,
+      "region": "Europe",
+      "jobType": "Full-time",
+      "level": "Senior",
+      "family": "Data Engineering",
+      "salary": null,
+      "postedAt": "2026-12-31T21:32:38.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [],
+      "skills": [
+        "Python",
+        "Docker",
+        "PostgreSQL",
+        "Data Quality",
+        "Prefect"
+      ],
+      "snippet": "Build the Market Leader in Satellite Analytics with us at LiveEOWe are looking for a highly skilled Senior Geospatial Data Engineer (f/m/x) to join Sektion 4, LiveEO’s government solutions team. LiveEO leverages satelli…",
+      "dedupeKey": "liveeo gmbh|senior geospatial data engineer government solutions f m x"
+    },
+    {
+      "id": "job-06a5ab512624beef",
+      "source": "arbeitnow",
+      "sourceId": "arbeitnow-data-engineer-everyone-is-welcome-berlin-sgs-311340",
+      "title": "Data Engineer (everyone is welcome)",
+      "company": "Sirius Facilities GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/sirius-facilities-gmbh/data-engineer-everyone-is-welcome-berlin-sgs-311340",
+      "location": "Berlin SGS",
+      "remote": false,
+      "region": "Europe",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Data Engineering",
+      "salary": null,
+      "postedAt": "2026-12-31T21:32:36.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [],
+      "skills": [
+        "Python",
+        "SQL",
+        "Azure",
+        "CI/CD"
+      ],
+      "snippet": "Deine AufgabenVerantwortung für die produktive Datenversorgung von Business Analytics und weiteren FachbereichenSicherstellung eines stabilen Betriebs der Datenpipelines aus SAP und Salesforce, sowohl während der Überga…",
+      "dedupeKey": "sirius facilities gmbh|data engineer everyone is welcome"
+    },
+    {
+      "id": "job-86099cc320003a26",
+      "source": "arbeitnow",
+      "sourceId": "arbeitnow-remote-data-engineer-115536",
+      "title": "Data Engineer",
+      "company": "Spectrum Life",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spectrum-life/remote-data-engineer-115536",
+      "location": "Remote - UK",
+      "remote": false,
+      "region": "Europe",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Data Engineering",
+      "salary": null,
+      "postedAt": "2026-12-31T21:32:35.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [],
+      "skills": [
+        "Python",
+        "SQL",
+        "AWS",
+        "Data Modeling",
+        "Data Quality",
+        "Redshift",
+        "LLM"
+      ],
+      "snippet": "About us:Spectrum.Life is a whole-of-health digital partner that guides organisations and their people to thrive, with connected mental health at the centre of what we do. We deliver clinically backed digital health, me…",
+      "dedupeKey": "spectrum life|data engineer"
+    },
+    {
+      "id": "job-e658cba841495523",
+      "source": "datajobs",
+      "sourceId": "datajobs-1085250",
+      "title": "Sr. Data Engineer II",
+      "company": "MetroStar",
+      "url": "https://datajobs.io/job/sr-data-engineer-ii-1085250",
+      "location": "Chantilly, VA",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Senior",
+      "family": "Data Engineering",
+      "salary": "$180k–200k / yr",
+      "postedAt": "2026-12-31T18:01:47.000Z",
+      "firstSeen": "2026-12-29T14:56:56.199Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Data",
+        "onsite"
+      ],
+      "skills": [],
+      "snippet": "Sr. Data Engineer II at MetroStar. onsite role in Data.",
+      "dedupeKey": "metrostar|sr data engineer ii"
+    },
     {
       "id": "job-6ab133efb845e37d",
       "source": "jobseveryhour",
@@ -187,6 +1055,30 @@
       "dedupeKey": "sun king|data engineer"
     },
     {
+      "id": "job-456a40ff8cb06640",
+      "source": "jobseveryhour",
+      "sourceId": "jseh-analytics-engineer-riskified",
+      "title": "Analytics Engineer",
+      "company": "Riskified",
+      "url": "https://jobseveryhour.com/job/analytics-engineer-riskified/",
+      "location": "Lisbon",
+      "remote": false,
+      "region": "Europe",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Analytics Engineering",
+      "salary": "€32K - €39K",
+      "postedAt": "2026-12-31T13:40:32.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Engineering"
+      ],
+      "skills": [],
+      "snippet": "Analytics Engineer at Riskified. Engineering.",
+      "dedupeKey": "riskified|analytics engineer"
+    },
+    {
       "id": "job-2c0a4173212d679e",
       "source": "arbeitnow",
       "sourceId": "arbeitnow-senior-data-engineer-berlin-419617",
@@ -202,7 +1094,7 @@
       "salary": null,
       "postedAt": "2026-12-31T12:30:57.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Processing",
         "Data Engineer"
@@ -210,6 +1102,30 @@
       "skills": [],
       "snippet": "Ihre AufgabenAls Senior Data Engineer (m/w/d) bei ANGEHEUERT GmbH Personalberatung in Berlin arbeiten Sie in einem hybriden Arbeitsmodell mit einer wöchentlichen Arbeitszeit von 40 Stunden und einer Probezeit von einem…",
       "dedupeKey": "angeheuert gmbh personalberatung|senior data engineer m w d"
+    },
+    {
+      "id": "job-f5641c8358f664a6",
+      "source": "jobseveryhour",
+      "sourceId": "jseh-data-reliability-engineer-sensor-tower-2",
+      "title": "Data Reliability Engineer",
+      "company": "Sensor Tower",
+      "url": "https://jobseveryhour.com/job/data-reliability-engineer-sensor-tower-2/",
+      "location": "Beijing, China",
+      "remote": false,
+      "region": "Asia-Pacific",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "DataOps & Reliability",
+      "salary": null,
+      "postedAt": "2026-12-31T11:41:33.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Engineering"
+      ],
+      "skills": [],
+      "snippet": "Data Reliability Engineer at Sensor Tower. Engineering.",
+      "dedupeKey": "sensor tower|data reliability engineer"
     },
     {
       "id": "job-30a7d91c8938df19",
@@ -227,7 +1143,7 @@
       "salary": null,
       "postedAt": "2026-12-31T09:55:16.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Software Engineering"
       ],
@@ -254,7 +1170,7 @@
       "salary": null,
       "postedAt": "2026-12-31T09:55:14.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Tech & Engineering"
       ],
@@ -288,7 +1204,7 @@
       "salary": null,
       "postedAt": "2026-12-31T09:27:11.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "IT"
       ],
@@ -428,7 +1344,7 @@
       "salary": null,
       "postedAt": "2026-12-31T08:22:18.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -453,7 +1369,7 @@
       "salary": null,
       "postedAt": "2026-12-31T08:21:59.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -481,7 +1397,7 @@
       "salary": null,
       "postedAt": "2026-12-31T08:21:42.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "hybrid"
@@ -506,7 +1422,7 @@
       "salary": "$120k–204k / yr",
       "postedAt": "2026-12-31T08:21:21.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "hybrid"
@@ -531,7 +1447,7 @@
       "salary": null,
       "postedAt": "2026-12-31T08:20:58.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite",
@@ -557,7 +1473,7 @@
       "salary": null,
       "postedAt": "2026-12-31T08:20:36.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "hybrid"
@@ -607,7 +1523,7 @@
       "salary": null,
       "postedAt": "2026-12-31T06:40:16.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Research & Development / Engineering"
       ],
@@ -636,7 +1552,7 @@
       "salary": null,
       "postedAt": "2026-12-31T06:31:51.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data"
       ],
@@ -660,7 +1576,7 @@
       "salary": null,
       "postedAt": "2026-12-31T03:55:17.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Tech"
       ],
@@ -695,7 +1611,7 @@
       "salary": null,
       "postedAt": "2026-12-31T03:55:17.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Tech"
       ],
@@ -730,7 +1646,7 @@
       "salary": null,
       "postedAt": "2026-12-31T03:55:17.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Tech"
       ],
@@ -765,7 +1681,7 @@
       "salary": null,
       "postedAt": "2026-12-31T03:07:19.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data"
       ],
@@ -799,7 +1715,7 @@
       "salary": null,
       "postedAt": "2026-12-31T00:31:38.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "IT"
       ],
@@ -861,31 +1777,6 @@
       "dedupeKey": "optimized payments|lead data engineer payments risk"
     },
     {
-      "id": "job-e658cba841495523",
-      "source": "datajobs",
-      "sourceId": "datajobs-1084918",
-      "title": "Sr. Data Engineer II",
-      "company": "MetroStar",
-      "url": "https://datajobs.io/job/sr-data-engineer-ii-1084918",
-      "location": "Fairfax, VA",
-      "remote": false,
-      "region": "Other",
-      "jobType": "Full-time",
-      "level": "Senior",
-      "family": "Data Engineering",
-      "salary": "$180k–200k / yr",
-      "postedAt": "2026-12-31T00:15:56.000Z",
-      "firstSeen": "2026-12-29T14:56:56.199Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
-      "tags": [
-        "Data",
-        "onsite"
-      ],
-      "skills": [],
-      "snippet": "Sr. Data Engineer II at MetroStar. onsite role in Data.",
-      "dedupeKey": "metrostar|sr data engineer ii"
-    },
-    {
       "id": "job-eaa2457c33fd35ff",
       "source": "datajobs",
       "sourceId": "datajobs-1084917",
@@ -936,6 +1827,102 @@
       "dedupeKey": "amazon com services llc|senior data engineer ads ai core services"
     },
     {
+      "id": "job-bb58c2eccfcfba98",
+      "source": "jobseveryhour",
+      "sourceId": "jseh-analytics-engineer-ii-health-equity-analytics-children-s-health",
+      "title": "Analytics Engineer II - Health Equity Analytics",
+      "company": "Children's Health",
+      "url": "https://jobseveryhour.com/job/analytics-engineer-ii-health-equity-analytics-children-s-health/",
+      "location": "Dallas, TX, US",
+      "remote": false,
+      "region": "Other",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Analytics Engineering",
+      "salary": null,
+      "postedAt": "2026-12-31T00:00:00.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Engineering"
+      ],
+      "skills": [],
+      "snippet": "Analytics Engineer II - Health Equity Analytics at Children's Health. Engineering.",
+      "dedupeKey": "children s health|analytics engineer ii health equity analytics"
+    },
+    {
+      "id": "job-15a8f71505d66ca2",
+      "source": "jobseveryhour",
+      "sourceId": "jseh-data-engineer-secops-data-security-strategic-systems-international",
+      "title": "Data Engineer (SecOps / Data Security)",
+      "company": "Strategic Systems International",
+      "url": "https://jobseveryhour.com/job/data-engineer-secops-data-security-strategic-systems-international/",
+      "location": "Lahore, Punjab, Pakistan",
+      "remote": false,
+      "region": "Asia-Pacific",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Data Engineering",
+      "salary": null,
+      "postedAt": "2026-12-31T00:00:00.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Security"
+      ],
+      "skills": [],
+      "snippet": "Data Engineer (SecOps / Data Security) at Strategic Systems International. Security.",
+      "dedupeKey": "strategic systems international|data engineer secops data security"
+    },
+    {
+      "id": "job-8a12b1c49fdb643e",
+      "source": "jobseveryhour",
+      "sourceId": "jseh-data-engineer-northbay-solutions-3",
+      "title": "Data Engineer",
+      "company": "NorthBay Solutions",
+      "url": "https://jobseveryhour.com/job/data-engineer-northbay-solutions-3/",
+      "location": "Islamabad, Pakistan",
+      "remote": false,
+      "region": "Asia-Pacific",
+      "jobType": "Full-time",
+      "level": "Mid",
+      "family": "Data Engineering",
+      "salary": null,
+      "postedAt": "2026-12-31T00:00:00.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Engineering"
+      ],
+      "skills": [],
+      "snippet": "Data Engineer at NorthBay Solutions. Engineering.",
+      "dedupeKey": "northbay solutions|data engineer"
+    },
+    {
+      "id": "job-4361f4ca54cb54fb",
+      "source": "jobseveryhour",
+      "sourceId": "jseh-senior-data-engineer-northbay-solutions-9",
+      "title": "Senior Data Engineer",
+      "company": "NorthBay Solutions",
+      "url": "https://jobseveryhour.com/job/senior-data-engineer-northbay-solutions-9/",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "remote": false,
+      "region": "Middle East & Africa",
+      "jobType": "Full-time",
+      "level": "Senior",
+      "family": "Data Engineering",
+      "salary": null,
+      "postedAt": "2026-12-31T00:00:00.000Z",
+      "firstSeen": "2027-01-01T14:53:31.090Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
+      "tags": [
+        "Engineering"
+      ],
+      "skills": [],
+      "snippet": "Senior Data Engineer at NorthBay Solutions. Engineering.",
+      "dedupeKey": "northbay solutions|senior data engineer"
+    },
+    {
       "id": "job-80a05834ab4aa9a7",
       "source": "jobicy",
       "sourceId": "jobicy-173634",
@@ -951,7 +1938,7 @@
       "salary": null,
       "postedAt": "2026-12-30T23:37:24.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Contract"
@@ -986,7 +1973,7 @@
       "salary": null,
       "postedAt": "2026-12-30T23:36:25.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Contract"
@@ -1021,7 +2008,7 @@
       "salary": "$140k–160k / yr",
       "postedAt": "2026-12-30T23:35:45.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Contract"
@@ -1121,7 +2108,7 @@
       "salary": null,
       "postedAt": "2026-12-30T21:31:33.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Technology"
       ],
@@ -1151,7 +2138,7 @@
       "salary": null,
       "postedAt": "2026-12-30T19:56:24.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Engineering"
       ],
@@ -1175,7 +2162,7 @@
       "salary": null,
       "postedAt": "2026-12-30T17:30:51.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Scientist"
       ],
@@ -1204,7 +2191,7 @@
       "salary": null,
       "postedAt": "2026-12-30T16:45:02.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Full-Stack Programming",
         "Full-Time"
@@ -1262,11 +2249,10 @@
       "salary": "EUR 61k–72k / yr",
       "postedAt": "2026-12-30T14:38:20.000Z",
       "firstSeen": "2026-12-30T14:13:03.189Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Full-Time",
-        "Data",
         "Engineering"
       ],
       "skills": [
@@ -1298,7 +2284,7 @@
       "salary": null,
       "postedAt": "2026-12-30T12:25:26.000Z",
       "firstSeen": "2026-12-30T14:13:03.189Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Full-Time",
@@ -1335,7 +2321,7 @@
       "salary": null,
       "postedAt": "2026-12-30T12:25:23.000Z",
       "firstSeen": "2026-12-30T14:13:03.189Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Full-Time",
@@ -1372,7 +2358,7 @@
       "salary": null,
       "postedAt": "2026-12-30T11:16:23.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Full-Time"
@@ -1476,7 +2462,7 @@
       "salary": null,
       "postedAt": "2026-12-30T09:51:58.000Z",
       "firstSeen": "2026-12-25T15:31:28.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Customer Cluster Finance",
         "Remote"
@@ -1603,7 +2589,7 @@
       "salary": null,
       "postedAt": "2026-12-30T08:29:35.000Z",
       "firstSeen": "2026-12-30T14:13:03.189Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Engineering"
       ],
@@ -1627,7 +2613,7 @@
       "salary": "EUR 75k–95k / yr",
       "postedAt": "2026-12-30T04:20:24.000Z",
       "firstSeen": "2026-12-30T14:13:03.189Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Full-Time"
@@ -1696,7 +2682,7 @@
       "salary": null,
       "postedAt": "2026-12-30T03:08:03.000Z",
       "firstSeen": "2026-12-30T14:13:03.189Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data"
       ],
@@ -1765,7 +2751,7 @@
       "salary": null,
       "postedAt": "2026-12-30T00:12:39.000Z",
       "firstSeen": "2026-12-30T14:13:03.189Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Engineering"
       ],
@@ -1789,7 +2775,7 @@
       "salary": null,
       "postedAt": "2026-12-30T00:11:59.000Z",
       "firstSeen": "2026-12-30T14:13:03.189Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Engineering"
       ],
@@ -1813,7 +2799,7 @@
       "salary": "CA$110K - CA$135K",
       "postedAt": "2026-12-30T00:00:00.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Engineering"
       ],
@@ -1839,7 +2825,7 @@
       "salary": null,
       "postedAt": "2026-12-30T00:00:00.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Engineering"
       ],
@@ -1863,7 +2849,7 @@
       "salary": null,
       "postedAt": "2026-12-30T00:00:00.000Z",
       "firstSeen": "2026-12-31T14:26:00.454Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Engineering"
       ],
@@ -1889,7 +2875,7 @@
       "salary": null,
       "postedAt": "2026-12-30T00:00:00.000Z",
       "firstSeen": "2026-12-30T14:13:03.189Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Engineering"
       ],
@@ -1913,7 +2899,7 @@
       "salary": null,
       "postedAt": "2026-12-30T00:00:00.000Z",
       "firstSeen": "2026-12-24T00:00:00.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Engineering"
       ],
@@ -1937,7 +2923,7 @@
       "salary": "$105k–120k / yr",
       "postedAt": "2026-12-29T23:37:30.000Z",
       "firstSeen": "2026-12-30T14:13:03.189Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "hybrid"
@@ -2012,7 +2998,7 @@
       "salary": "$104k–173k / yr",
       "postedAt": "2026-12-29T23:36:12.000Z",
       "firstSeen": "2026-12-30T14:13:03.189Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -2037,7 +3023,7 @@
       "salary": "$140k–170k / yr",
       "postedAt": "2026-12-29T23:35:41.000Z",
       "firstSeen": "2026-12-30T14:13:03.189Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite",
@@ -2088,7 +3074,7 @@
       "salary": null,
       "postedAt": "2026-12-29T22:52:19.000Z",
       "firstSeen": "2026-12-30T14:13:03.189Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Engineering"
       ],
@@ -2112,7 +3098,7 @@
       "salary": null,
       "postedAt": "2026-12-29T22:51:17.000Z",
       "firstSeen": "2026-12-30T14:13:03.189Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Engineering"
       ],
@@ -2389,7 +3375,7 @@
       "salary": null,
       "postedAt": "2026-12-29T11:37:38.000Z",
       "firstSeen": "2026-12-29T14:56:56.199Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Full-Time"
@@ -2625,7 +3611,7 @@
       "salary": null,
       "postedAt": "2026-12-29T07:26:45.000Z",
       "firstSeen": "2026-12-29T14:56:56.199Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -2936,7 +3922,7 @@
       "salary": null,
       "postedAt": "2026-12-29T05:18:01.000Z",
       "firstSeen": "2026-12-29T14:56:56.199Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Contract"
@@ -2972,7 +3958,7 @@
       "salary": null,
       "postedAt": "2026-12-29T05:17:34.000Z",
       "firstSeen": "2026-12-29T14:56:56.199Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Full-Time"
@@ -3033,7 +4019,7 @@
       "salary": null,
       "postedAt": "2026-12-29T03:17:51.000Z",
       "firstSeen": "2026-12-29T14:56:56.199Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Full-Time"
@@ -3066,7 +4052,7 @@
       "salary": "$100k–130k / yr",
       "postedAt": "2026-12-29T02:16:11.000Z",
       "firstSeen": "2026-12-29T14:56:56.199Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Full-Time"
@@ -3096,7 +4082,7 @@
       "salary": "PLN 308k–428k / yr",
       "postedAt": "2026-12-29T01:18:05.000Z",
       "firstSeen": "2026-12-29T14:56:56.199Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Software Engineering",
         "Full-Time"
@@ -3510,66 +4496,6 @@
       "dedupeKey": "pergolux|senior analytics engineer marketing growth"
     },
     {
-      "id": "job-37abd0602d3bba44",
-      "source": "arbeitnow",
-      "sourceId": "arbeitnow-senior-oracle-data-warehouse-bi-developer-karlsruhe-33957",
-      "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-33957",
-      "location": "Karlsruhe, Baden-Württemberg, Deutschland",
-      "remote": false,
-      "region": "Europe",
-      "jobType": "Full-time",
-      "level": "Senior",
-      "family": "DataOps & Reliability",
-      "salary": null,
-      "postedAt": "2026-12-27T18:51:59.000Z",
-      "firstSeen": "2026-12-27T18:51:59.000Z",
-      "lastSeen": "2026-12-29T14:56:56.199Z",
-      "tags": [
-        "Customer Cluster Finance"
-      ],
-      "skills": [
-        "Python",
-        "SQL"
-      ],
-      "snippet": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum su…",
-      "dedupeKey": "virtual7 gmbh|senior oracle data warehouse bi developer m w d"
-    },
-    {
-      "id": "job-fba7cf26f3dbc2f1",
-      "source": "arbeitnow",
-      "sourceId": "arbeitnow-remote-data-analytics-engineer-bonn-203956",
-      "title": "Data Analytics Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-203956",
-      "location": "Homeoffice",
-      "remote": true,
-      "region": "Europe",
-      "jobType": "Contract",
-      "level": "Mid",
-      "family": "Analytics Engineering",
-      "salary": null,
-      "postedAt": "2026-12-27T18:51:59.000Z",
-      "firstSeen": "2026-12-27T18:51:59.000Z",
-      "lastSeen": "2026-12-29T14:56:56.199Z",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "skills": [
-        "Python",
-        "Airflow",
-        "Flink",
-        "Kubernetes",
-        "PostgreSQL",
-        "Iceberg",
-        "CI/CD"
-      ],
-      "snippet": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspar…",
-      "dedupeKey": "virtual7 gmbh|data analytics engineer m w d"
-    },
-    {
       "id": "job-537178c595b681d2",
       "source": "jobicy",
       "sourceId": "jobicy-172183",
@@ -3671,7 +4597,7 @@
       "salary": "EUR 40k–50k / yr",
       "postedAt": "2026-12-27T02:32:47.000Z",
       "firstSeen": "2026-12-27T02:32:47.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Software Engineering",
         "Full-Time"
@@ -3707,7 +4633,7 @@
       "salary": null,
       "postedAt": "2026-12-27T00:37:49.000Z",
       "firstSeen": "2026-12-27T00:37:49.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Full-Time"
@@ -3821,7 +4747,7 @@
       "salary": "$145k–195k / yr",
       "postedAt": "2026-12-26T13:30:46.000Z",
       "firstSeen": "2026-12-26T13:30:46.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Full-Time"
@@ -3857,7 +4783,7 @@
       "salary": null,
       "postedAt": "2026-12-26T11:31:12.000Z",
       "firstSeen": "2026-12-26T11:31:12.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "DevOps & Infrastructure",
         "Full-Time"
@@ -3887,7 +4813,7 @@
       "salary": null,
       "postedAt": "2026-12-26T11:31:06.000Z",
       "firstSeen": "2026-12-26T11:31:06.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Full-Time"
@@ -3923,7 +4849,7 @@
       "salary": null,
       "postedAt": "2026-12-26T10:26:06.000Z",
       "firstSeen": "2026-12-26T10:26:06.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Internship"
@@ -3952,7 +4878,7 @@
       "salary": null,
       "postedAt": "2026-12-26T09:31:33.000Z",
       "firstSeen": "2026-12-26T09:31:33.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Technology"
       ],
@@ -3978,7 +4904,7 @@
       "salary": null,
       "postedAt": "2026-12-26T01:30:23.000Z",
       "firstSeen": "2026-12-26T00:55:25.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data Science & Analytics",
         "Full-Time"
@@ -4655,7 +5581,7 @@
       "salary": "$59–98 / hr",
       "postedAt": "2026-12-24T16:20:22.000Z",
       "firstSeen": "2026-12-24T16:20:22.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "remote"
@@ -4835,7 +5761,7 @@
       "salary": null,
       "postedAt": "2026-12-23T23:27:20.000Z",
       "firstSeen": "2026-12-23T23:27:20.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "hybrid"
@@ -5176,7 +6102,7 @@
       "salary": null,
       "postedAt": "2026-12-23T12:40:20.000Z",
       "firstSeen": "2026-12-23T12:40:20.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "DevOps and Sysadmin",
         "Full-Time"
@@ -5287,7 +6213,7 @@
       "salary": "$154k–181k / yr",
       "postedAt": "2026-12-23T07:18:07.000Z",
       "firstSeen": "2026-12-23T07:18:07.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -5312,7 +6238,7 @@
       "salary": null,
       "postedAt": "2026-12-23T07:16:49.000Z",
       "firstSeen": "2026-12-23T07:16:49.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -5337,7 +6263,7 @@
       "salary": null,
       "postedAt": "2026-12-23T07:15:59.000Z",
       "firstSeen": "2026-12-23T07:15:59.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -5619,7 +6545,7 @@
       "salary": "$124k–186k / yr",
       "postedAt": "2026-12-22T15:10:54.000Z",
       "firstSeen": "2026-12-22T15:10:54.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -5644,7 +6570,7 @@
       "salary": "$170k–210k / yr",
       "postedAt": "2026-12-22T07:15:34.000Z",
       "firstSeen": "2026-12-22T07:15:14.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -5703,7 +6629,7 @@
       "salary": "$154k–181k / yr",
       "postedAt": "2026-12-21T23:12:04.000Z",
       "firstSeen": "2026-12-21T23:12:04.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -5728,7 +6654,7 @@
       "salary": null,
       "postedAt": "2026-12-21T11:48:00.000Z",
       "firstSeen": "2026-12-21T11:48:00.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Full-Stack Programming",
         "Full-Time"
@@ -5749,36 +6675,6 @@
       "dedupeKey": "act education corp|lead software engineer data warehouse"
     },
     {
-      "id": "job-6c82761a47cf780f",
-      "source": "weworkremotely",
-      "sourceId": "wwr-fd203cf71b6fd2fa",
-      "title": "Head of Analytics Engineering",
-      "company": "ClassDojo",
-      "url": "https://weworkremotely.com/remote-jobs/classdojo-head-of-analytics-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "USA Only",
-      "remote": true,
-      "region": "North America",
-      "jobType": "Full-time",
-      "level": "Lead",
-      "family": "Analytics Engineering",
-      "salary": null,
-      "postedAt": "2026-12-19T10:40:07.000Z",
-      "firstSeen": "2026-12-19T10:40:07.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
-      "tags": [
-        "Full-Stack Programming",
-        "Full-Time"
-      ],
-      "skills": [
-        "SQL",
-        "Airflow",
-        "dbt",
-        "Data Modeling"
-      ],
-      "snippet": "Headquarters: Remote ClassDojo's goal is to give every child on Earth an education they love.We started by building a powerful network for communication. ClassDojo’s flagship app is the #1 communication app connecting K…",
-      "dedupeKey": "classdojo|head of analytics engineering"
-    },
-    {
       "id": "job-15f07d9cef847690",
       "source": "datajobs",
       "sourceId": "datajobs-1069568",
@@ -5794,7 +6690,7 @@
       "salary": null,
       "postedAt": "2026-12-19T06:30:50.000Z",
       "firstSeen": "2026-12-19T06:30:50.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -5819,7 +6715,7 @@
       "salary": "$94k–137k / yr",
       "postedAt": "2026-12-18T22:30:41.000Z",
       "firstSeen": "2026-12-18T22:30:41.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "hybrid"
@@ -5844,7 +6740,7 @@
       "salary": "$110k–130k / yr",
       "postedAt": "2026-12-18T22:30:24.000Z",
       "firstSeen": "2026-12-18T22:30:24.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "hybrid"
@@ -6019,7 +6915,7 @@
       "salary": "$110k–130k / yr",
       "postedAt": "2026-12-17T14:50:20.000Z",
       "firstSeen": "2026-12-17T14:50:20.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "hybrid"
@@ -6047,7 +6943,7 @@
       "salary": "$196k–265k / yr",
       "postedAt": "2026-12-17T01:15:21.000Z",
       "firstSeen": "2026-12-17T01:15:21.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -6122,7 +7018,7 @@
       "salary": null,
       "postedAt": "2026-12-15T14:05:44.000Z",
       "firstSeen": "2026-12-15T14:05:44.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "hybrid"
@@ -6147,7 +7043,7 @@
       "salary": "$140k–150k / yr",
       "postedAt": "2026-12-15T06:19:23.000Z",
       "firstSeen": "2026-12-14T22:16:43.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -6172,7 +7068,7 @@
       "salary": null,
       "postedAt": "2026-12-12T08:20:11.000Z",
       "firstSeen": "2026-12-12T08:20:11.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Full-Stack Programming",
         "Full-Time"
@@ -6206,7 +7102,7 @@
       "salary": null,
       "postedAt": "2026-12-11T18:34:07.000Z",
       "firstSeen": "2026-12-11T18:34:07.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Full-Stack Programming",
         "Full-Time"
@@ -6239,7 +7135,7 @@
       "salary": null,
       "postedAt": "2026-12-11T17:00:09.000Z",
       "firstSeen": "2026-12-11T17:00:09.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Full-Stack Programming",
         "Full-Time"
@@ -6275,7 +7171,7 @@
       "salary": null,
       "postedAt": "2026-12-10T18:33:53.000Z",
       "firstSeen": "2026-12-10T18:33:53.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Full-Stack Programming",
         "Full-Time"
@@ -6311,7 +7207,7 @@
       "salary": null,
       "postedAt": "2026-12-10T13:20:19.000Z",
       "firstSeen": "2026-12-10T13:20:19.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Full-Stack Programming",
         "Contract"
@@ -6347,7 +7243,7 @@
       "salary": "$167k–209k / yr",
       "postedAt": "2026-12-09T05:56:02.000Z",
       "firstSeen": "2026-12-09T05:56:02.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "hybrid"
@@ -6372,7 +7268,7 @@
       "salary": "$200k–225k / yr",
       "postedAt": "2026-12-08T05:55:19.000Z",
       "firstSeen": "2026-12-08T05:55:19.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -6397,7 +7293,7 @@
       "salary": null,
       "postedAt": "2026-12-05T18:33:21.000Z",
       "firstSeen": "2026-12-05T18:33:21.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Full-Stack Programming",
         "Full-Time"
@@ -6427,7 +7323,7 @@
       "salary": "$132k–179k / yr",
       "postedAt": "2026-12-04T21:34:43.000Z",
       "firstSeen": "2026-12-04T21:34:43.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -6452,7 +7348,7 @@
       "salary": null,
       "postedAt": "2026-12-04T16:20:08.000Z",
       "firstSeen": "2026-12-04T16:20:08.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Full-Stack Programming",
         "Full-Time"
@@ -6488,7 +7384,7 @@
       "salary": "$95k–161k / yr",
       "postedAt": "2026-12-04T13:56:00.000Z",
       "firstSeen": "2026-12-04T13:56:00.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -6513,7 +7409,7 @@
       "salary": null,
       "postedAt": "2026-12-04T10:00:05.000Z",
       "firstSeen": "2026-12-04T10:00:05.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Full-Stack Programming",
         "Full-Time"
@@ -6549,7 +7445,7 @@
       "salary": null,
       "postedAt": "2026-12-04T06:02:22.000Z",
       "firstSeen": "2026-12-04T06:02:22.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Full-Stack Programming",
         "Full-Time"
@@ -6582,7 +7478,7 @@
       "salary": null,
       "postedAt": "2026-12-03T13:45:40.000Z",
       "firstSeen": "2026-12-03T13:45:40.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Data",
         "onsite"
@@ -6609,7 +7505,7 @@
       "salary": null,
       "postedAt": "2026-12-03T06:02:48.000Z",
       "firstSeen": "2026-12-03T06:02:48.000Z",
-      "lastSeen": "2026-12-31T14:26:00.454Z",
+      "lastSeen": "2027-01-01T14:53:31.090Z",
       "tags": [
         "Full-Stack Programming",
         "Full-Time"

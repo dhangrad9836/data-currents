@@ -1,0 +1,148 @@
+{
+  "date": "2027-01-01",
+  "title": "Field Brief · 2027-01-01",
+  "shortRead": "8 sources were scanned and 10 fresh items were kept. Here are the three currents worth your attention, the hiring signal from the board, and one move for this week.",
+  "currents": [
+    {
+      "title": "Data Stack Weekly #3: Connect the Agent Second",
+      "whatChanged": "DataEngineer Hub published this on 2027-01-01.",
+      "whyItMatters": "Issue #3: connect the agent second — dbt MCP, serving contracts, medallion tests, refactor, reruns.",
+      "action": "Read the source and note one implication for your stack or your next project.",
+      "sourceIds": [
+        4
+      ]
+    },
+    {
+      "title": "Show HN: Recovering your data from an undocumented file format using only vizbin",
+      "whatChanged": "Hacker News published this on 2026-12-22.",
+      "whyItMatters": "34 points · 18 comments on Hacker News",
+      "action": "Read the source and note one implication for your stack or your next project.",
+      "sourceIds": [
+        7
+      ]
+    },
+    {
+      "title": "Amazon Athena and DuckDB: AWS Rebuilds Serverless SQL on an Open-Source Engine",
+      "whatChanged": "DataStackSignals published this on 2026-12-05.",
+      "whyItMatters": "Lightweight, embeddable analytical engines are moving from local notebooks into managed cloud services, changing assumptions about how much infrastructure interactive analytics requires.",
+      "action": "Read the source and note one implication for your stack or your next project.",
+      "sourceIds": [
+        8
+      ]
+    }
+  ],
+  "hiringSignal": {
+    "headline": "34 new to the board · 266 roles tracked",
+    "body": "Data Engineering is the largest group, with 179 of 266 listings. 28% are marked remote. Most-mentioned skills: Python, SQL, Airflow, Data Modeling, dbt. Skill counts come from listing text, so treat them as a signal, not a census."
+  },
+  "transitionMove": {
+    "title": "Write the service promise for one table",
+    "body": "A useful data engineer can name who uses a table, when it must arrive, and what happens if it is late. Write that promise in five lines before touching the orchestration tool.",
+    "exercise": "Add a \"Service promise\" block to your project README: audience, deadline, freshness rule, owner, and escalation path."
+  },
+  "oneThingToTry": "Open one job listing you would want, underline every unmet requirement, and pick the one you can close this week.",
+  "mode": "digest",
+  "provider": null,
+  "model": null,
+  "note": null,
+  "generatedAt": "2027-01-01T14:53:33.473Z",
+  "scanned": 8,
+  "rawCount": 501,
+  "jobStats": {
+    "total": 266,
+    "newCount": 34,
+    "remoteShare": 28,
+    "topFamily": "Data Engineering",
+    "topSkills": [
+      {
+        "name": "Python",
+        "count": 82
+      },
+      {
+        "name": "SQL",
+        "count": 74
+      },
+      {
+        "name": "Airflow",
+        "count": 45
+      },
+      {
+        "name": "Data Modeling",
+        "count": 45
+      },
+      {
+        "name": "dbt",
+        "count": 40
+      },
+      {
+        "name": "AWS",
+        "count": 38
+      }
+    ]
+  },
+  "sources": [
+    {
+      "ref": 4,
+      "title": "Data Stack Weekly #3: Connect the Agent Second",
+      "url": "https://dataengineerhub.blog/articles/data-stack-weekly-3-connect-the-agent-second/",
+      "source": "DataEngineer Hub",
+      "via": null,
+      "publishedAt": "2027-01-01T07:00:00.000Z",
+      "snippet": "Issue #3: connect the agent second — dbt MCP, serving contracts, medallion tests, refactor, reruns."
+    },
+    {
+      "ref": 7,
+      "title": "Show HN: Recovering your data from an undocumented file format using only vizbin",
+      "url": "https://github.com/scottvr/vizbin",
+      "source": "Hacker News",
+      "via": null,
+      "publishedAt": "2026-12-22T09:53:39Z",
+      "snippet": "34 points · 18 comments on Hacker News"
+    },
+    {
+      "ref": 8,
+      "title": "Amazon Athena and DuckDB: AWS Rebuilds Serverless SQL on an Open-Source Engine",
+      "url": "https://datastacksignals.com/insights/amazon-athena-duckdb-open-source-engine",
+      "source": "DataStackSignals",
+      "via": null,
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "snippet": "Lightweight, embeddable analytical engines are moving from local notebooks into managed cloud services, changing assumptions about how much infrastructure interactive analytics requires."
+    },
+    {
+      "ref": 5,
+      "title": "I Built 60 Data Engineering Skills for AI Coding Agents — Here's Why, and What They Don't Do Yet",
+      "url": "https://dataengineerhub.blog/articles/data-engineering-agent-skills/",
+      "source": "DataEngineer Hub",
+      "via": null,
+      "publishedAt": "2026-12-27T06:30:00.000Z",
+      "snippet": "60 portable SKILL.md agent skills for data engineering — Snowflake, dbt, Airflow, SQL, Spark, Kafka and AWS — with guardrails, exact commands and verification steps. Free, MIT, install in one command."
+    },
+    {
+      "ref": 6,
+      "title": "Data Stack Weekly #2: Inventory Is Not Authority",
+      "url": "https://dataengineerhub.blog/articles/data-stack-weekly-2-inventory-is-not-authority/",
+      "source": "DataEngineer Hub",
+      "via": null,
+      "publishedAt": "2026-12-25T14:00:00.000Z",
+      "snippet": "Issue #2 of Data Stack Weekly: inventory is not authority — discovery lag, data-quality memory versus judgement, quarantine reconciliation, orchestration granularity, batch scoring as a table contract, and pricing the Gold table."
+    },
+    {
+      "ref": 9,
+      "title": "AWS Context: A Managed Context Graph for Enterprise AI Agents Reaches General Availability",
+      "url": "https://datastacksignals.com/insights/aws-context-managed-context-graph-enterprise-ai-agents",
+      "source": "DataStackSignals",
+      "via": null,
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "snippet": "Business context for AI agents is becoming a managed cloud service, with access governed by existing identity controls and answers traceable to their sources."
+    },
+    {
+      "ref": 10,
+      "title": "BigQuery AI Functions: Structured Analysis of Unstructured Data Moves into SQL",
+      "url": "https://datastacksignals.com/insights/bigquery-ai-functions-unstructured-data-sql",
+      "source": "DataStackSignals",
+      "via": null,
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "snippet": "Turning documents, text and logs into structured, analysable data is becoming a SQL task inside the warehouse rather than a separate processing pipeline."
+    }
+  ]
+}
